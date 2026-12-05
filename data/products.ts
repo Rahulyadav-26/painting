@@ -258,7 +258,6 @@ No returns`,
     isNew: true,
     inStock: true,
     isComingSoon: false,
-    isPhysicalOnly: true,
     images: [
       "/images/products/powerful-krishna-black-painting-print.jpg",
     ],
