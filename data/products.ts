@@ -245,6 +245,48 @@ No returns`,
     rating: 5.0,
     reviewCount: 38,
   },
+  {
+    id: "7",
+    title: "Powerful Krishna Black Painting Print",
+    slug: "powerful-krishna-black-painting-print",
+    artist: "Minted Whimsy Atelier",
+    category: "Painting",
+    medium: "Acrylic",
+    size: "A5 (14.8×21 cm)",
+    price: 99,
+    currency: "INR",
+    isNew: true,
+    inStock: true,
+    isComingSoon: false,
+    isPhysicalOnly: true,
+    images: [
+      "/images/products/powerful-krishna-black-painting-print.jpg",
+    ],
+    description: `Powerful Krishna Black Painting Print
+A striking monochrome acrylic artwork print featuring Lord Krishna in dynamic motion, crafted with bold black acrylic tones and fine white highlights.
+
+Product Details:
+• Artwork: Powerful Krishna Black Painting Print
+• Size: A5 (14.8 × 21 cm)
+• Colors / Medium: Acrylic
+• Format: Physical Art Print / Digital Art Print
+• Delivery Charge: ₹80 courier delivery
+
+No returns`,
+    tags: [
+      "painting",
+      "krishna",
+      "krishna painting",
+      "black painting",
+      "acrylic",
+      "a5 print",
+      "art print",
+      "spiritual art",
+      "wall art",
+    ],
+    rating: 5.0,
+    reviewCount: 24,
+  },
 ];
 
 export const getFeaturedProducts = (): Product[] =>

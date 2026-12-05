@@ -354,7 +354,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                     Dimensions
                   </span>
                   <span className="font-semibold text-gray-800">
-                    {deliveryOption === "digital"
+                    {deliveryOption === "digital" || product.category === "Painting"
                       ? product.size
                       : "Physical Sheet (A4 / 21×30 cm)"}
                   </span>

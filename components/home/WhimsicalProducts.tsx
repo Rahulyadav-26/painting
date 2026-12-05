@@ -13,6 +13,7 @@ const CATEGORY_TABS = [
   { id: "Daily Planner", label: "Planner", title: "Daily Planners", subtitle: "Organize your days with warmth & intention 🗓️" },
   { id: "Coloring pages", label: "Colouring Pages", title: "Colouring Pages", subtitle: "Relaxing storybook illustrations to bring to life 🎨" },
   { id: "Notes", label: "Cozy Notes", title: "Cozy Notes", subtitle: "Charming note pages for sweet thoughts & journaling 📝" },
+  { id: "Painting", label: "Painting", title: "Paintings", subtitle: "Hand-painted & whimsical artworks to brighten your space 🖼️" },
 ];
 
 export default function WhimsicalProducts() {
@@ -67,11 +68,24 @@ export default function WhimsicalProducts() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.25 }}
-            className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6"
           >
-            {displayedProducts.map((prod, idx) => (
-              <ProductCard key={prod.id} product={prod} index={idx} />
-            ))}
+            {displayedProducts.length > 0 ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                {displayedProducts.map((prod, idx) => (
+                  <ProductCard key={prod.id} product={prod} index={idx} />
+                ))}
+              </div>
+            ) : (
+              <div className="text-center py-14 px-6 bg-white rounded-3xl border border-[#EBE8E3] max-w-lg mx-auto shadow-xs">
+                <p className="text-3xl mb-3">🎨</p>
+                <h3 className="text-lg font-bold text-[#1E1B1D] mb-1">
+                  {currentTab.title} Coming Soon!
+                </h3>
+                <p className="text-xs sm:text-sm text-[#575153]">
+                  We&apos;re crafting new whimsical pieces for this collection. Check back soon!
+                </p>
+              </div>
+            )}
           </motion.div>
         </AnimatePresence>
 

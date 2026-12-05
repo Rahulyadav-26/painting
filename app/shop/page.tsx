@@ -15,11 +15,13 @@ const ALL_CATEGORIES = [
   { id: "Daily Planner" as const, label: "Planner" },
   { id: "Coloring pages" as const, label: "Colouring Pages" },
   { id: "Notes" as const, label: "Cozy Notes" },
+  { id: "Painting" as const, label: "Painting" },
 ];
 
 const ALL_MEDIUMS: (ProductMedium | "All")[] = [
   "All",
   "Digital Printable / Tablet PDF",
+  "Acrylic",
 ];
 
 type SortOption = "featured" | "price-asc" | "price-desc" | "rating" | "newest";

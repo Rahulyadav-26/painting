@@ -101,6 +101,14 @@ export default function Footer() {
                   Coloring Pages
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/shop?category=Painting"
+                  className="hover:text-[#E05D78] transition-colors"
+                >
+                  Paintings
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -6,6 +6,7 @@ export type ProductCategory =
   | "Notes"
   | "Stickers"
   | "Coloring pages"
+  | "Painting"
   | "Abstract"
   | "Landscape"
   | "Portrait"
@@ -27,6 +28,7 @@ export type ProductMedium =
 
 export type ProductSize =
   | "Digital (A4 / US Letter / Tablet)"
+  | "A5 (14.8×21 cm)"
   | "A4 (21×30 cm)"
   | "A3 (30×42 cm)"
   | "8×10 in"
