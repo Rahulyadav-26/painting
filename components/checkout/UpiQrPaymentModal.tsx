@@ -155,7 +155,7 @@ export default function UpiQrPaymentModal({
 
   return (
     <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto animate-in fade-in duration-200">
-      <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-pink-100 relative my-6">
+      <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-sky-100 relative my-6">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -168,7 +168,7 @@ export default function UpiQrPaymentModal({
         <div>
           {/* Header */}
           <div className="text-center mb-5">
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#FF7096] uppercase tracking-wider bg-pink-50 px-3.5 py-1 rounded-full border border-pink-100 mb-2">
+            <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#1F2266] uppercase tracking-wider bg-sky-50 px-3.5 py-1 rounded-full border border-sky-100 mb-2">
               <QrCode size={13} /> Secure Bank Transfer
             </div>
             <h2
@@ -183,13 +183,13 @@ export default function UpiQrPaymentModal({
           </div>
 
           {/* Amount & Timer Banner */}
-          <div className="bg-[#FFF8F5] rounded-2xl p-4 border border-pink-100 mb-5 flex items-center justify-between">
+          <div className="bg-[#F8FAFB] rounded-2xl p-4 border border-sky-100 mb-5 flex items-center justify-between">
             <div>
               <span className="text-[11px] text-gray-500 font-medium block">
                 Amount in UPI QR (Rs)
               </span>
               <div className="flex items-baseline gap-2">
-                <span className="text-2xl font-black text-[#D6657E]">
+                <span className="text-2xl font-black text-[#2A2F7A]">
                   ₹{inrAmount.toFixed(2)}
                 </span>
                 <span className="text-xs text-gray-500 font-medium">
@@ -206,7 +206,7 @@ export default function UpiQrPaymentModal({
                   className={
                     timeLeft < 60
                       ? "text-red-500 animate-pulse"
-                      : "text-[#FF7096]"
+                      : "text-[#1F2266]"
                   }
                 />
                 <span
@@ -226,10 +226,10 @@ export default function UpiQrPaymentModal({
           </div>
 
           {/* Timer Progress Bar */}
-          <div className="w-full bg-pink-100 h-1.5 rounded-full overflow-hidden mb-5">
+          <div className="w-full bg-sky-100 h-1.5 rounded-full overflow-hidden mb-5">
             <div
               className={`h-full transition-all duration-1000 ${
-                timeLeft < 60 ? "bg-red-500" : "bg-[#FF7096]"
+                timeLeft < 60 ? "bg-red-500" : "bg-[#1F2266]"
               }`}
               style={{ width: `${100 - progressPct}%` }}
             />
@@ -267,7 +267,7 @@ export default function UpiQrPaymentModal({
                     />
                     {/* Centered Brand Badge */}
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                      <div className="w-10 h-10 rounded-full bg-white shadow-md border-2 border-pink-200 flex items-center justify-center text-base font-bold text-[#FF7096]">
+                      <div className="w-10 h-10 rounded-full bg-white shadow-md border-2 border-sky-200 flex items-center justify-center text-base font-bold text-[#1F2266]">
                         ₹
                       </div>
                     </div>
@@ -344,7 +344,7 @@ export default function UpiQrPaymentModal({
             {/* Mobile Direct Pay Button */}
             <a
               href={upiUri}
-              className="w-full py-2.5 px-4 rounded-xl bg-[#FFF5F7] border border-pink-200 text-[#FF7096] hover:bg-pink-100 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors sm:hidden"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#EDF4F7] border border-sky-200 text-[#1F2266] hover:bg-sky-100 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors sm:hidden"
             >
               <Smartphone size={14} />
               <span>Tap to Pay ₹{inrAmount.toFixed(2)} via Installed UPI App</span>
@@ -373,7 +373,7 @@ export default function UpiQrPaymentModal({
           </div>
 
           {/* UTR Input & Confirmation */}
-          <div className="border-t border-pink-100 pt-3 space-y-3">
+          <div className="border-t border-sky-100 pt-3 space-y-3">
             <div>
               <label className="block text-xs font-semibold text-gray-700 mb-1">
                 Enter 12-Digit UPI Transaction / UTR Number *
@@ -390,7 +390,7 @@ export default function UpiQrPaymentModal({
                 className={`w-full px-3.5 py-2.5 rounded-xl text-xs font-mono font-semibold focus:outline-none focus:ring-2 transition-all ${
                   errorMsg
                     ? "bg-red-50/50 border-2 border-red-400 text-red-900 focus:ring-red-400"
-                    : "bg-[#FFF8F5] border border-pink-200 text-gray-900 focus:ring-[#FF7096]"
+                    : "bg-[#F8FAFB] border border-sky-200 text-gray-900 focus:ring-[#1F2266]"
                 }`}
               />
               <p className="text-[10px] text-gray-400 mt-1">
@@ -402,7 +402,7 @@ export default function UpiQrPaymentModal({
               type="button"
               onClick={handleConfirmPayment}
               disabled={verifying || isExpired || !utrNumber.trim()}
-              className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#FF7096] to-[#E0659B] text-white font-bold text-xs shadow-md shadow-pink-200 hover:opacity-95 active:scale-[0.99] transition-all flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#1F2266] to-[#23286B] text-white font-bold text-xs shadow-md shadow-sky-200 hover:opacity-95 active:scale-[0.99] transition-all flex items-center justify-center gap-2 disabled:opacity-50"
             >
               {verifying ? (
                 <>

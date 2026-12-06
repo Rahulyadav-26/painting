@@ -16,7 +16,7 @@ const variantConfig: Record<
 > = {
   new: {
     label: "New",
-    style: "bg-[#D6657E] text-white",
+    style: "bg-[#2A2F7A] text-white",
   },
   sale: {
     label: "Sale",

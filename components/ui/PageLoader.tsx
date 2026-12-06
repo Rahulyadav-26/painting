@@ -109,9 +109,9 @@ export default function PageLoader({
         ${className}
       `}
       style={{
-        backgroundColor: "#FFF0F4",
+        backgroundColor: "#EDF4F7",
         backgroundImage: `
-          radial-gradient(circle at 50% 50%, #FFF5F7 0%, #FFF0F4 65%, #FDE6EC 100%)
+          radial-gradient(circle at 50% 50%, #EDF4F7 0%, #EDF4F7 65%, #EDF4F7 100%)
         `,
       }}
     >
@@ -144,7 +144,7 @@ export default function PageLoader({
               width={s.size}
               height={s.size}
               viewBox="0 0 24 24"
-              fill="#FF7096"
+              fill="#1F2266"
             >
               <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" />
             </svg>
@@ -181,8 +181,8 @@ export default function PageLoader({
                 r="65%"
               >
                 <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.8" />
-                <stop offset="55%" stopColor="#FFDEE7" stopOpacity="0.65" />
-                <stop offset="100%" stopColor="#FFC2D2" stopOpacity="0.5" />
+                <stop offset="55%" stopColor="#DCE9EF" stopOpacity="0.65" />
+                <stop offset="100%" stopColor="#C9DEE8" stopOpacity="0.5" />
               </radialGradient>
             </defs>
 
@@ -193,7 +193,7 @@ export default function PageLoader({
               rx="15.5"
               ry="15"
               fill="url(#lensGradient)"
-              stroke="#FF7096"
+              stroke="#1F2266"
               strokeWidth="2.1"
               strokeLinecap="round"
               initial={{ scale: 0.85, opacity: 0 }}
@@ -208,7 +208,7 @@ export default function PageLoader({
               rx="15.5"
               ry="15"
               fill="url(#lensGradient)"
-              stroke="#FF7096"
+              stroke="#1F2266"
               strokeWidth="2.1"
               strokeLinecap="round"
               initial={{ scale: 0.85, opacity: 0 }}
@@ -219,7 +219,7 @@ export default function PageLoader({
             {/* Center Bridge / Knot */}
             <motion.path
               d="M 58.5 44 C 59.5 41 60.5 41 61.5 44"
-              stroke="#FF7096"
+              stroke="#1F2266"
               strokeWidth="2.1"
               strokeLinecap="round"
               fill="none"
@@ -230,7 +230,7 @@ export default function PageLoader({
               cy="43.5"
               rx="2.2"
               ry="1.8"
-              fill="#FF7096"
+              fill="#1F2266"
             />
 
             {/* Left Lens Glare Highlight */}
@@ -258,7 +258,7 @@ export default function PageLoader({
                 y1="29"
                 x2="44"
                 y2="12"
-                stroke="#FF7096"
+                stroke="#1F2266"
                 strokeWidth="1.9"
                 strokeLinecap="round"
               />
@@ -267,7 +267,7 @@ export default function PageLoader({
                 y1="12"
                 x2="46.5"
                 y2="12"
-                stroke="#FF7096"
+                stroke="#1F2266"
                 strokeWidth="1.9"
                 strokeLinecap="round"
               />
@@ -276,7 +276,7 @@ export default function PageLoader({
                 cx="44"
                 cy="12"
                 r="1.8"
-                fill="#FF7096"
+                fill="#1F2266"
                 animate={{
                   scale: [1, 1.35, 1],
                   opacity: [0.75, 1, 0.75],
@@ -292,7 +292,7 @@ export default function PageLoader({
             {/* Left Curled Ribbon Leg */}
             <motion.path
               d="M 57 48 C 53 56 48 61 44 67 C 42 71 45 74 48 73"
-              stroke="#FF7096"
+              stroke="#1F2266"
               strokeWidth="1.9"
               strokeLinecap="round"
               fill="none"
@@ -310,7 +310,7 @@ export default function PageLoader({
             {/* Right Curled Ribbon Leg */}
             <motion.path
               d="M 63 48 C 67 56 72 61 76 67 C 78 71 75 74 72 73"
-              stroke="#FF7096"
+              stroke="#1F2266"
               strokeWidth="1.9"
               strokeLinecap="round"
               fill="none"
@@ -336,10 +336,10 @@ export default function PageLoader({
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -3 }}
           transition={{ duration: 0.3 }}
-          className="flex items-center text-[#D6456E] text-base md:text-[18px] font-medium tracking-wide"
+          className="flex items-center text-[#1F2266] text-base md:text-[18px] font-medium tracking-wide"
           style={{
             fontFamily: "var(--font-display, 'Playfair Display', Georgia, serif)",
-            textShadow: "0 1px 2px rgba(214, 69, 110, 0.08)",
+            textShadow: "0 1px 2px rgba(31, 34, 102, 0.08)",
           }}
         >
           <span>{displayText.replace(/\.{3}$/, "")}</span>
@@ -359,7 +359,7 @@ export default function PageLoader({
                   delay: i * 0.22,
                   ease: "easeInOut",
                 }}
-                className="font-bold text-[#D6456E]"
+                className="font-bold text-[#1F2266]"
               >
                 .
               </motion.span>
@@ -368,7 +368,7 @@ export default function PageLoader({
         </motion.div>
 
         {showSubtitle && (
-          <p className="mt-1 text-xs text-[#B57C90] tracking-widest uppercase font-light">
+          <p className="mt-1 text-xs text-[#9CA3AF] tracking-widest uppercase font-light">
             Minted Whimsy Atelier
           </p>
         )}
@@ -382,12 +382,12 @@ export default function PageLoader({
           transition={{ duration: 0.5, delay: 0.15 }}
           className="mt-5 flex flex-col items-center"
         >
-          <div className="relative w-36 h-[2.5px] bg-[#FFD4E2] rounded-full overflow-hidden">
+          <div className="relative w-36 h-[2.5px] bg-[#DCE9EF] rounded-full overflow-hidden">
             <motion.div
-              className="absolute left-0 top-0 bottom-0 rounded-full bg-gradient-to-r from-[#FFA0B4] via-[#FF7096] to-[#D6456E]"
+              className="absolute left-0 top-0 bottom-0 rounded-full bg-gradient-to-r from-[#A8D0DE] via-[#1F2266] to-[#1F2266]"
               style={{
                 width: `${currentProgress}%`,
-                boxShadow: "0 0 6px rgba(255, 112, 150, 0.4)",
+                boxShadow: "0 0 6px rgba(31, 34, 102, 0.4)",
               }}
               transition={{ ease: "easeOut", duration: 0.2 }}
             />
@@ -405,7 +405,7 @@ export default function PageLoader({
             />
           </div>
 
-          <span className="mt-2 text-[10px] font-medium text-[#C48498] tabular-nums tracking-widest">
+          <span className="mt-2 text-[10px] font-medium text-[#9CA3AF] tabular-nums tracking-widest">
             {Math.round(currentProgress)}%
           </span>
         </motion.div>

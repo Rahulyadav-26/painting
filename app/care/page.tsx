@@ -11,10 +11,10 @@ export const metadata = {
 export default function CareGuidePage() {
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 sm:py-16">
+      <div className="bg-[#EDF4F7] py-12 sm:py-16">
         <div className="section-container max-w-4xl">
           <div className="text-center mb-16">
-            <span className="text-xs font-bold text-[#FF69B4] uppercase tracking-widest bg-pink-100 px-3 py-1 rounded-full">
+            <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-sky-100 px-3 py-1 rounded-full">
               Collector Preservation
             </span>
             <h1
@@ -30,7 +30,7 @@ export default function CareGuidePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-3">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-3">
               <div className="w-10 h-10 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center">
                 <Sun size={20} />
               </div>
@@ -42,7 +42,7 @@ export default function CareGuidePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-3">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-3">
               <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-500 flex items-center justify-center">
                 <Droplets size={20} />
               </div>
@@ -54,7 +54,7 @@ export default function CareGuidePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-3">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-3">
               <div className="w-10 h-10 rounded-2xl bg-emerald-50 text-emerald-500 flex items-center justify-center">
                 <Wind size={20} />
               </div>
@@ -66,8 +66,8 @@ export default function CareGuidePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-pink-50 text-[#FF69B4] flex items-center justify-center">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-3">
+              <div className="w-10 h-10 rounded-2xl bg-sky-50 text-[#1F2266] flex items-center justify-center">
                 <Shield size={20} />
               </div>
               <h2 className="font-bold text-gray-900 text-base">Professional Framing</h2>

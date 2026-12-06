@@ -121,8 +121,8 @@ export default function CheckoutPage() {
   if (!mounted || authLoading) {
     return (
       <MainLayout>
-        <div className="min-h-[75vh] flex flex-col items-center justify-center bg-[#FFF5F7]">
-          <div className="w-10 h-10 border-4 border-pink-200 border-t-[#FF7096] rounded-full animate-spin mb-4" />
+        <div className="min-h-[75vh] flex flex-col items-center justify-center bg-[#EDF4F7]">
+          <div className="w-10 h-10 border-4 border-sky-200 border-t-[#1F2266] rounded-full animate-spin mb-4" />
           <p className="text-xs font-semibold text-gray-500">
             Verifying your collector session & security credentials...
           </p>
@@ -148,11 +148,11 @@ export default function CheckoutPage() {
   if (!isAuthenticated || !user) {
     return (
       <MainLayout>
-        <div className="bg-[#FFF5F7] py-12 px-4 min-h-[85vh]">
+        <div className="bg-[#EDF4F7] py-12 px-4 min-h-[85vh]">
           <div className="max-w-4xl mx-auto">
             {/* Header info */}
             <div className="text-center mb-8">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-pink-50 px-4 py-1.5 rounded-full border border-pink-100 mb-3">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-sky-50 px-4 py-1.5 rounded-full border border-sky-100 mb-3">
                 <Lock size={12} /> Authentication Required
               </span>
               <h1
@@ -169,7 +169,7 @@ export default function CheckoutPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
               {/* Left Column: Sign In / Sign Up Call to Action */}
-              <div className="md:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-pink-100 shadow-xl space-y-6">
+              <div className="md:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-sky-100 shadow-xl space-y-6">
                 <div>
                   <h2 className="text-base font-bold text-gray-900 mb-1 flex items-center gap-2">
                     <span>Atelier Collector Access</span>
@@ -182,7 +182,7 @@ export default function CheckoutPage() {
                 <div className="space-y-3">
                   <Link
                     href="/login?redirect=/checkout"
-                    className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#FF7096] to-[#E0659B] text-white font-semibold text-xs shadow-md shadow-pink-200 hover:opacity-95 transition-all flex items-center justify-center gap-2"
+                    className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#1F2266] to-[#23286B] text-white font-semibold text-xs shadow-md shadow-sky-200 hover:opacity-95 transition-all flex items-center justify-center gap-2"
                   >
                     <LogIn size={15} />
                     <span>Sign In to Existing Account</span>
@@ -190,7 +190,7 @@ export default function CheckoutPage() {
 
                   <Link
                     href="/register?redirect=/checkout"
-                    className="w-full py-3.5 px-6 rounded-2xl bg-white border border-pink-300 text-gray-800 hover:bg-pink-50 font-semibold text-xs transition-all flex items-center justify-center gap-2"
+                    className="w-full py-3.5 px-6 rounded-2xl bg-white border border-sky-300 text-gray-800 hover:bg-sky-50 font-semibold text-xs transition-all flex items-center justify-center gap-2"
                   >
                     <UserPlus size={15} />
                     <span>Create a New Collector Account</span>
@@ -199,7 +199,7 @@ export default function CheckoutPage() {
 
 
                 {/* Guarantees */}
-                <div className="space-y-2.5 pt-4 border-t border-pink-100 text-xs text-gray-600">
+                <div className="space-y-2.5 pt-4 border-t border-sky-100 text-xs text-gray-600">
                   <div className="flex items-center gap-2.5">
                     <ShieldCheck size={16} className="text-emerald-500 shrink-0" />
                     <span>Personalized Certificate of Authenticity tied to your profile</span>
@@ -209,15 +209,15 @@ export default function CheckoutPage() {
                     <span>Direct insured tracking notifications & delivery coordination</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <CheckCircle size={16} className="text-[#FF7096] shrink-0" />
+                    <CheckCircle size={16} className="text-[#1F2266] shrink-0" />
                     <span>Lifetime digital access to 300 DPI high-res artwork archives</span>
                   </div>
                 </div>
               </div>
 
               {/* Right Column: Order Preview */}
-              <div className="md:col-span-5 bg-white rounded-3xl p-6 border border-pink-100 shadow-sm space-y-4">
-                <div className="flex items-center justify-between border-b border-pink-100 pb-3">
+              <div className="md:col-span-5 bg-white rounded-3xl p-6 border border-sky-100 shadow-sm space-y-4">
+                <div className="flex items-center justify-between border-b border-sky-100 pb-3">
                   <h3 className="font-bold text-sm text-gray-900">Your Art Selection</h3>
                   <span className="text-xs text-gray-500 font-medium">
                     {items.reduce((sum, it) => sum + it.quantity, 0)} Items
@@ -227,7 +227,7 @@ export default function CheckoutPage() {
                 {items.length === 0 ? (
                   <div className="text-center py-6 text-xs text-gray-400">
                     <p>No items in cart.</p>
-                    <Link href="/shop" className="text-[#FF7096] font-semibold hover:underline mt-2 inline-block">
+                    <Link href="/shop" className="text-[#1F2266] font-semibold hover:underline mt-2 inline-block">
                       Browse Gallery
                     </Link>
                   </div>
@@ -236,7 +236,7 @@ export default function CheckoutPage() {
                     <div className="space-y-3 max-h-56 overflow-y-auto pr-1">
                       {items.map(({ product, quantity, deliveryOption }) => (
                         <div key={`${product.id}-${deliveryOption || "digital"}`} className="flex items-center gap-3">
-                          <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-pink-50 border border-pink-100 shrink-0">
+                          <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-sky-50 border border-sky-100 shrink-0">
                             <Image
                               src={product.images[0]}
                               alt={product.title}
@@ -252,7 +252,7 @@ export default function CheckoutPage() {
                             <p className="text-[11px] text-gray-500 flex items-center gap-1 mt-0.5">
                               <span>Qty {quantity}</span>
                               <span>•</span>
-                              <span className={deliveryOption === "physical" ? "text-amber-700 font-semibold" : "text-[#FF7096] font-semibold"}>
+                              <span className={deliveryOption === "physical" ? "text-amber-700 font-semibold" : "text-[#1F2266] font-semibold"}>
                                 {deliveryOption === "physical" ? "📦 Physical" : "📱 Digital"}
                               </span>
                             </p>
@@ -264,14 +264,14 @@ export default function CheckoutPage() {
                       ))}
                     </div>
 
-                    <div className="border-t border-pink-100 pt-3 space-y-1.5 text-xs text-gray-600">
+                    <div className="border-t border-sky-100 pt-3 space-y-1.5 text-xs text-gray-600">
                       <div className="flex justify-between">
                         <span>Product Subtotal</span>
                         <span className="font-semibold text-gray-800">{formatPrice(subtotal)}</span>
                       </div>
-                      <div className="flex justify-between pt-2 border-t border-pink-100 text-sm font-bold text-gray-900">
+                      <div className="flex justify-between pt-2 border-t border-sky-100 text-sm font-bold text-gray-900">
                         <span>Total Payable</span>
-                        <span className="text-[#D6657E] text-lg font-black">
+                        <span className="text-[#2A2F7A] text-lg font-black">
                           {formatPrice(grandTotal)}
                         </span>
                       </div>
@@ -290,7 +290,7 @@ export default function CheckoutPage() {
   if (items.length === 0 && !orderComplete) {
     return (
       <MainLayout>
-        <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-6 bg-[#FFF5F7]">
+        <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-6 bg-[#EDF4F7]">
           <div className="text-5xl mb-4">🛍️</div>
           <h2
             style={{ fontFamily: "var(--font-display)" }}
@@ -313,8 +313,8 @@ export default function CheckoutPage() {
   if (orderComplete) {
     return (
       <MainLayout>
-        <div className="bg-[#FFF5F7] py-16 min-h-[80vh] flex items-center justify-center px-4">
-          <div className="bg-white rounded-3xl p-8 sm:p-12 max-w-xl w-full text-center border border-pink-100 shadow-xl animate-in fade-in duration-300">
+        <div className="bg-[#EDF4F7] py-16 min-h-[80vh] flex items-center justify-center px-4">
+          <div className="bg-white rounded-3xl p-8 sm:p-12 max-w-xl w-full text-center border border-sky-100 shadow-xl animate-in fade-in duration-300">
             <div
               className={`w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 ${
                 paymentMethod === "upi_qr"
@@ -333,7 +333,7 @@ export default function CheckoutPage() {
               className={`text-xs font-bold uppercase tracking-widest px-3.5 py-1 rounded-full border ${
                 paymentMethod === "upi_qr"
                   ? "text-amber-800 bg-amber-100 border-amber-300"
-                  : "text-[#FF7096] bg-pink-50 border-pink-100"
+                  : "text-[#1F2266] bg-sky-50 border-sky-100"
               }`}
             >
               {paymentMethod === "upi_qr"
@@ -370,7 +370,7 @@ export default function CheckoutPage() {
               )}
             </p>
 
-            <div className="bg-[#FFF8F5] p-5 rounded-2xl border border-pink-100 text-left text-xs mb-8 space-y-2">
+            <div className="bg-[#F8FAFB] p-5 rounded-2xl border border-sky-100 text-left text-xs mb-8 space-y-2">
               <div className="flex justify-between">
                 <span className="text-gray-500">Order ID:</span>
                 <span className="font-bold text-gray-900 font-mono">{orderId}</span>
@@ -397,7 +397,7 @@ export default function CheckoutPage() {
               </div>
               <div className="flex justify-between">
                 <span className="text-gray-500">Payment Gateway:</span>
-                <span className="font-semibold uppercase text-[#FF7096]">
+                <span className="font-semibold uppercase text-[#1F2266]">
                   {paymentMethod === "upi_qr"
                     ? "Dynamic UPI QR (Verified)"
                     : paymentMethod === "razorpay"
@@ -405,9 +405,9 @@ export default function CheckoutPage() {
                     : "Cash on Delivery"}
                 </span>
               </div>
-              <div className="flex justify-between items-center pt-1 border-t border-pink-100">
+              <div className="flex justify-between items-center pt-1 border-t border-sky-100">
                 <span className="text-gray-500">Product PDF Delivery:</span>
-                <span className="font-semibold text-[#FF7096] flex items-center gap-1">
+                <span className="font-semibold text-[#1F2266] flex items-center gap-1">
                   <Mail size={12} /> {user.email}
                 </span>
               </div>
@@ -415,9 +415,9 @@ export default function CheckoutPage() {
 
             {/* Digital Product Delivery Card */}
             {paymentMethod === "razorpay" && (
-              <div className="bg-gradient-to-br from-pink-50 via-white to-rose-50 border border-pink-200 rounded-2xl p-5 mb-8 text-left shadow-sm">
+              <div className="bg-gradient-to-br from-sky-50 via-white to-rose-50 border border-sky-200 rounded-2xl p-5 mb-8 text-left shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#FF7096] text-white flex items-center justify-center shrink-0 shadow-sm shadow-pink-200">
+                  <div className="w-10 h-10 rounded-xl bg-[#1F2266] text-white flex items-center justify-center shrink-0 shadow-sm shadow-sky-200">
                     <FileText size={20} />
                   </div>
                   <div className="flex-1 min-w-0">
@@ -441,7 +441,7 @@ export default function CheckoutPage() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 bg-[#2B2329] text-white hover:bg-gray-800 text-xs font-semibold px-4 py-2 rounded-xl shadow-sm transition-all"
                       >
-                        <Download size={13} className="text-[#FF7096]" />
+                        <Download size={13} className="text-[#1F2266]" />
                         <span>Download Product PDF Now</span>
                       </a>
 
@@ -449,9 +449,9 @@ export default function CheckoutPage() {
                         type="button"
                         onClick={() => handleResendProductEmail(orderId)}
                         disabled={resendingEmail}
-                        className="inline-flex items-center gap-1.5 bg-white border border-pink-300 text-gray-700 hover:bg-pink-50 text-xs font-semibold px-3.5 py-2 rounded-xl transition-all disabled:opacity-50"
+                        className="inline-flex items-center gap-1.5 bg-white border border-sky-300 text-gray-700 hover:bg-sky-50 text-xs font-semibold px-3.5 py-2 rounded-xl transition-all disabled:opacity-50"
                       >
-                        <Mail size={13} className="text-[#FF7096]" />
+                        <Mail size={13} className="text-[#1F2266]" />
                         <span>{resendingEmail ? "Sending..." : "Resend to My Email"}</span>
                       </button>
                     </div>
@@ -466,7 +466,7 @@ export default function CheckoutPage() {
               </Link>
               <Link
                 href="/shop"
-                className="btn-pill bg-white text-gray-700 border border-pink-200 hover:bg-pink-50 text-xs px-6 py-3"
+                className="btn-pill bg-white text-gray-700 border border-sky-200 hover:bg-sky-50 text-xs px-6 py-3"
               >
                 Continue Exploring Art
               </Link>
@@ -665,7 +665,7 @@ export default function CheckoutPage() {
             contact: phone,
           },
           theme: {
-            color: "#FF7096",
+            color: "#1F2266",
           },
           handler: async function (response: any) {
             await handleVerifyRazorpayPayment({
@@ -699,11 +699,11 @@ export default function CheckoutPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-10 min-h-[85vh]">
+      <div className="bg-[#EDF4F7] py-10 min-h-[85vh]">
         <div className="section-container">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-2 text-xs text-gray-500">
-              <Link href="/cart" className="hover:text-[#FF7096] flex items-center gap-1 font-medium">
+              <Link href="/cart" className="hover:text-[#1F2266] flex items-center gap-1 font-medium">
                 <ArrowLeft size={14} /> Back to Cart
               </Link>
               <span>/</span>
@@ -711,12 +711,12 @@ export default function CheckoutPage() {
             </div>
 
             {/* Authenticated user pill */}
-            <div className="flex items-center gap-2 bg-white px-3.5 py-1.5 rounded-full border border-pink-200 text-xs shadow-xs">
+            <div className="flex items-center gap-2 bg-white px-3.5 py-1.5 rounded-full border border-sky-200 text-xs shadow-xs">
               <UserCheck size={14} className="text-emerald-500" />
               <span className="text-gray-600">
                 Logged in as <strong className="text-gray-900">{user.name || user.email}</strong>
               </span>
-              <span className="text-[10px] bg-pink-100 text-[#FF7096] px-2 py-0.5 rounded-full font-bold">
+              <span className="text-[10px] bg-sky-100 text-[#1F2266] px-2 py-0.5 rounded-full font-bold">
                 Patron
               </span>
             </div>
@@ -726,10 +726,10 @@ export default function CheckoutPage() {
             {/* Left Column: Checkout Form (7 cols) */}
             <div className="lg:col-span-7 flex flex-col gap-6">
               {/* Step 1: Contact Information & Delivery Address */}
-              <div className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm space-y-5">
+              <div className="bg-white p-6 rounded-3xl border border-sky-100 shadow-sm space-y-5">
                 <div className="flex items-center justify-between">
                   <h2 className="text-sm font-bold text-gray-900 uppercase tracking-wider flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-full bg-[#FF7096] text-white flex items-center justify-center text-xs">
+                    <span className="w-6 h-6 rounded-full bg-[#1F2266] text-white flex items-center justify-center text-xs">
                       1
                     </span>
                     Collector &amp; Delivery Information
@@ -752,7 +752,7 @@ export default function CheckoutPage() {
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       placeholder="e.g. Rahul Verma"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096] font-medium"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266] font-medium"
                     />
                     <p className="text-[10px] text-gray-400 mt-1">
                       Inscribed on your Certificate of Authenticity &amp; parcel label
@@ -790,7 +790,7 @@ export default function CheckoutPage() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, "").slice(0, 10))}
                         placeholder="9876543210"
-                        className="w-full pl-12 pr-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096]"
+                        className="w-full pl-12 pr-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                       />
                     </div>
                     <p className="text-[10px] text-gray-400 mt-1">
@@ -803,8 +803,8 @@ export default function CheckoutPage() {
                   {/* Delivery Address Fields for Physical Delivery */}
                   {isPhysical && (
                     <>
-                      <div className="sm:col-span-2 pt-2 border-t border-pink-100">
-                        <div className="flex items-center gap-1.5 text-xs font-bold text-[#D6657E] uppercase tracking-wider mb-2">
+                      <div className="sm:col-span-2 pt-2 border-t border-sky-100">
+                        <div className="flex items-center gap-1.5 text-xs font-bold text-[#2A2F7A] uppercase tracking-wider mb-2">
                           <MapPin size={13} />
                           <span>Physical Delivery Address (Courier Dispatch)</span>
                         </div>
@@ -820,7 +820,7 @@ export default function CheckoutPage() {
                           value={address}
                           onChange={(e) => setAddress(e.target.value)}
                           placeholder="e.g. Flat 402, Lotus Residency, 12th Main Road, Indiranagar"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                         />
                       </div>
 
@@ -833,7 +833,7 @@ export default function CheckoutPage() {
                           value={apartment}
                           onChange={(e) => setApartment(e.target.value)}
                           placeholder="e.g. Near Metro Station / Opposite BDA Complex"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                         />
                       </div>
 
@@ -847,7 +847,7 @@ export default function CheckoutPage() {
                           value={city}
                           onChange={(e) => setCity(e.target.value)}
                           placeholder="e.g. Bengaluru"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                         />
                       </div>
 
@@ -861,7 +861,7 @@ export default function CheckoutPage() {
                           value={state}
                           onChange={(e) => setState(e.target.value)}
                           placeholder="e.g. Karnataka"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                         />
                       </div>
 
@@ -876,7 +876,7 @@ export default function CheckoutPage() {
                           value={pincode}
                           onChange={(e) => setPincode(e.target.value.replace(/[^0-9]/g, "").slice(0, 6))}
                           placeholder="e.g. 560038"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF7096] font-mono tracking-wider"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266] font-mono tracking-wider"
                         />
                       </div>
                     </>
@@ -885,10 +885,10 @@ export default function CheckoutPage() {
               </div>
 
               {/* Step 2: Payment Gateway Selection */}
-              <div className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm">
+              <div className="bg-white p-6 rounded-3xl border border-sky-100 shadow-sm">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="text-sm font-bold text-gray-900 uppercase tracking-wider flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-full bg-[#FF7096] text-white flex items-center justify-center text-xs">
+                    <span className="w-6 h-6 rounded-full bg-[#1F2266] text-white flex items-center justify-center text-xs">
                       2
                     </span>
                     Payment Selection
@@ -903,8 +903,8 @@ export default function CheckoutPage() {
                   <label
                     className={`flex items-start gap-3 p-4 rounded-2xl border cursor-pointer transition-all ${
                       paymentMethod === "upi_qr"
-                        ? "border-[#FF7096] bg-pink-50/40 ring-2 ring-pink-200"
-                        : "border-pink-100 hover:border-pink-200"
+                        ? "border-[#1F2266] bg-sky-50/40 ring-2 ring-sky-200"
+                        : "border-sky-100 hover:border-sky-200"
                     }`}
                   >
                     <input
@@ -912,15 +912,15 @@ export default function CheckoutPage() {
                       name="payment"
                       checked={paymentMethod === "upi_qr"}
                       onChange={() => setPaymentMethod("upi_qr")}
-                      className="accent-[#FF7096] mt-0.5"
+                      className="accent-[#1F2266] mt-0.5"
                     />
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
                         <span className="font-bold text-gray-900 text-sm flex items-center gap-1.5">
-                          <QrCode size={15} className="text-[#FF7096]" />
+                          <QrCode size={15} className="text-[#1F2266]" />
                           Dynamic UPI QR Code (Direct Bank Transfer)
                         </span>
-                        <span className="text-[10px] font-bold text-white bg-gradient-to-r from-[#FF7096] to-[#E0659B] px-2.5 py-0.5 rounded-full shadow-xs">
+                        <span className="text-[10px] font-bold text-white bg-gradient-to-r from-[#1F2266] to-[#23286B] px-2.5 py-0.5 rounded-full shadow-xs">
                           Fast & Recommended
                         </span>
                       </div>
@@ -952,8 +952,8 @@ export default function CheckoutPage() {
                   <label
                     className={`flex items-start gap-3 p-4 rounded-2xl border cursor-pointer transition-all ${
                       paymentMethod === "razorpay"
-                        ? "border-[#FF7096] bg-pink-50/40 ring-2 ring-pink-200"
-                        : "border-pink-100 hover:border-pink-200"
+                        ? "border-[#1F2266] bg-sky-50/40 ring-2 ring-sky-200"
+                        : "border-sky-100 hover:border-sky-200"
                     }`}
                   >
                     <input
@@ -961,12 +961,12 @@ export default function CheckoutPage() {
                       name="payment"
                       checked={paymentMethod === "razorpay"}
                       onChange={() => setPaymentMethod("razorpay")}
-                      className="accent-[#FF7096] mt-0.5"
+                      className="accent-[#1F2266] mt-0.5"
                     />
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
                         <span className="font-bold text-gray-900 text-sm flex items-center gap-1.5">
-                          <Zap size={14} className="text-[#FF7096]" />
+                          <Zap size={14} className="text-[#1F2266]" />
                           Cards & NetBanking (Razorpay)
                         </span>
                       </div>
@@ -980,8 +980,8 @@ export default function CheckoutPage() {
                   <label
                     className={`flex items-start gap-3 p-4 rounded-2xl border cursor-pointer transition-all ${
                       paymentMethod === "physical_delivery"
-                        ? "border-[#FF7096] bg-pink-50/40 ring-2 ring-pink-200"
-                        : "border-pink-100 hover:border-pink-200"
+                        ? "border-[#1F2266] bg-sky-50/40 ring-2 ring-sky-200"
+                        : "border-sky-100 hover:border-sky-200"
                     }`}
                   >
                     <input
@@ -989,12 +989,12 @@ export default function CheckoutPage() {
                       name="payment"
                       checked={paymentMethod === "physical_delivery"}
                       onChange={() => setPaymentMethod("physical_delivery")}
-                      className="accent-[#FF7096] mt-0.5"
+                      className="accent-[#1F2266] mt-0.5"
                     />
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
                         <span className="font-bold text-gray-900 text-sm flex items-center gap-1.5">
-                          <Truck size={15} className="text-[#FF7096]" />
+                          <Truck size={15} className="text-[#1F2266]" />
                           Physical Delivery Option
                         </span>
                         <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
@@ -1002,7 +1002,7 @@ export default function CheckoutPage() {
                         </span>
                       </div>
                       <p className="text-gray-600 text-[11px] mt-1 leading-relaxed">
-                        <strong className="text-[#C23D5B] block mb-0.5 font-bold">
+                        <strong className="text-[#171B4D] block mb-0.5 font-bold">
                           User pay first online — there is no COD (Cash on Delivery) option.
                         </strong>
                         Choose this option for physical printed stickers, stationery &amp; art parcels delivered directly to your doorstep. All physical orders are 100% prepaid and will be carefully packaged and dispatched via courier after online payment is confirmed. Standard shipping charge of ₹80 applies on orders below ₹500. <strong>Orders above ₹500 get FREE Shipping!</strong>
@@ -1010,7 +1010,7 @@ export default function CheckoutPage() {
 
                       {/* Sub-selector for prepaid method */}
                       {paymentMethod === "physical_delivery" && (
-                        <div className="mt-3 pt-3 border-t border-pink-200/60 flex flex-col gap-2">
+                        <div className="mt-3 pt-3 border-t border-sky-200/60 flex flex-col gap-2">
                           <span className="text-[11px] font-bold text-gray-800">
                             Select Prepaid Payment Method (Pay First):
                           </span>
@@ -1022,7 +1022,7 @@ export default function CheckoutPage() {
                               }}
                               className={`flex items-center gap-2 p-2.5 rounded-xl border cursor-pointer transition-all ${
                                 physicalPaySubMethod === "upi_qr"
-                                  ? "bg-white border-[#FF7096] ring-1 ring-[#FF7096]"
+                                  ? "bg-white border-[#1F2266] ring-1 ring-[#1F2266]"
                                   : "bg-white/60 border-gray-200 hover:bg-white"
                               }`}
                             >
@@ -1031,10 +1031,10 @@ export default function CheckoutPage() {
                                 name="phys_pay_method"
                                 checked={physicalPaySubMethod === "upi_qr"}
                                 onChange={() => setPhysicalPaySubMethod("upi_qr")}
-                                className="accent-[#FF7096]"
+                                className="accent-[#1F2266]"
                               />
                               <span className="font-semibold text-xs text-gray-800 flex items-center gap-1">
-                                <QrCode size={13} className="text-[#FF7096]" />
+                                <QrCode size={13} className="text-[#1F2266]" />
                                 Dynamic UPI QR (GPay / PhonePe)
                               </span>
                             </div>
@@ -1046,7 +1046,7 @@ export default function CheckoutPage() {
                               }}
                               className={`flex items-center gap-2 p-2.5 rounded-xl border cursor-pointer transition-all ${
                                 physicalPaySubMethod === "razorpay"
-                                  ? "bg-white border-[#FF7096] ring-1 ring-[#FF7096]"
+                                  ? "bg-white border-[#1F2266] ring-1 ring-[#1F2266]"
                                   : "bg-white/60 border-gray-200 hover:bg-white"
                               }`}
                             >
@@ -1055,10 +1055,10 @@ export default function CheckoutPage() {
                                 name="phys_pay_method"
                                 checked={physicalPaySubMethod === "razorpay"}
                                 onChange={() => setPhysicalPaySubMethod("razorpay")}
-                                className="accent-[#FF7096]"
+                                className="accent-[#1F2266]"
                               />
                               <span className="font-semibold text-xs text-gray-800 flex items-center gap-1">
-                                <Zap size={13} className="text-[#FF7096]" />
+                                <Zap size={13} className="text-[#1F2266]" />
                                 Cards / NetBanking (Razorpay)
                               </span>
                             </div>
@@ -1073,8 +1073,8 @@ export default function CheckoutPage() {
 
             {/* Right Column: Order Summary (5 cols) */}
             <div className="lg:col-span-5 flex flex-col gap-5 sticky top-28">
-              <div className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-4">
-                <h3 className="font-bold text-sm text-gray-900 border-b border-pink-100 pb-3 flex items-center justify-between">
+              <div className="bg-white p-6 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-4">
+                <h3 className="font-bold text-sm text-gray-900 border-b border-sky-100 pb-3 flex items-center justify-between">
                   <span>Order Summary</span>
                   <span className="text-xs text-gray-500 font-normal">
                     {items.reduce((acc, it) => acc + it.quantity, 0)} Paintings
@@ -1085,7 +1085,7 @@ export default function CheckoutPage() {
                 <div className="flex flex-col gap-3 max-h-60 overflow-y-auto pr-1">
                   {items.map(({ product, quantity, deliveryOption }) => (
                     <div key={`${product.id}-${deliveryOption || "digital"}`} className="flex items-center gap-3">
-                      <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-pink-50 border border-pink-100 shrink-0">
+                      <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-sky-50 border border-sky-100 shrink-0">
                         <Image
                           src={product.images[0]}
                           alt={product.title}
@@ -1101,7 +1101,7 @@ export default function CheckoutPage() {
                         <p className="text-[11px] text-gray-500 flex items-center gap-1.5 mt-0.5">
                           <span>Qty: {quantity}</span>
                           <span>•</span>
-                          <span className={deliveryOption === "physical" ? "text-amber-700 font-semibold" : "text-[#FF7096] font-semibold"}>
+                          <span className={deliveryOption === "physical" ? "text-amber-700 font-semibold" : "text-[#1F2266] font-semibold"}>
                             {deliveryOption === "physical" ? "📦 Physical" : "📱 Digital"}
                           </span>
                         </p>
@@ -1114,7 +1114,7 @@ export default function CheckoutPage() {
                 </div>
 
                 {/* Cost breakdown */}
-                <div className="border-t border-pink-100 pt-3 flex flex-col gap-2.5 text-xs text-gray-600">
+                <div className="border-t border-sky-100 pt-3 flex flex-col gap-2.5 text-xs text-gray-600">
                   <div className="flex justify-between items-center">
                     <span>Product Subtotal</span>
                     <span className="font-semibold text-gray-800">
@@ -1125,7 +1125,7 @@ export default function CheckoutPage() {
                   {/* Shipping Fee */}
                   <div className="flex justify-between items-center">
                     <span className="flex items-center gap-1.5">
-                      <Truck size={13} className="text-[#FF7096]" />
+                      <Truck size={13} className="text-[#1F2266]" />
                       Shipping Charge {isPhysical ? "(Physical Courier)" : ""}
                     </span>
                     {isPhysical ? (
@@ -1152,7 +1152,7 @@ export default function CheckoutPage() {
                     </div>
                   )}
 
-                  <div className="flex justify-between pt-2 border-t border-pink-100 text-sm items-baseline">
+                  <div className="flex justify-between pt-2 border-t border-sky-100 text-sm items-baseline">
                     <div>
                       <span className="font-bold text-gray-900 block">Total Payable</span>
                       <span className="text-[10px] text-gray-400">
@@ -1161,7 +1161,7 @@ export default function CheckoutPage() {
                           : "All taxes & fees included"}
                       </span>
                     </div>
-                    <span className="text-xl font-black text-[#D6657E]">
+                    <span className="text-xl font-black text-[#2A2F7A]">
                       ₹{inrGrandTotal.toFixed(0)}
                     </span>
                   </div>
@@ -1192,7 +1192,7 @@ export default function CheckoutPage() {
                 </button>
 
                 {/* Guarantees */}
-                <div className="pt-2 text-[11px] text-gray-500 space-y-2 border-t border-pink-100">
+                <div className="pt-2 text-[11px] text-gray-500 space-y-2 border-t border-sky-100">
                   <div className="flex items-center gap-2">
                     <ShieldCheck size={14} className="text-[#3FA66B] shrink-0" />
                     <span>Signed Certificate of Authenticity Included</span>
@@ -1225,7 +1225,7 @@ export default function CheckoutPage() {
       {/* Razorpay Sandbox Simulation Modal */}
       {showSandboxModal && pendingGatewayOrder && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-pink-100 relative animate-in fade-in zoom-in-95 duration-200">
+          <div className="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-sky-100 relative animate-in fade-in zoom-in-95 duration-200">
             <button
               onClick={() => setShowSandboxModal(false)}
               className="absolute top-4 right-4 text-gray-400 hover:text-gray-600 p-1"
@@ -1250,7 +1250,7 @@ export default function CheckoutPage() {
               </div>
             </div>
 
-            <div className="bg-[#FFF8F5] p-3.5 rounded-2xl border border-pink-100 flex items-center justify-between mb-5">
+            <div className="bg-[#F8FAFB] p-3.5 rounded-2xl border border-sky-100 flex items-center justify-between mb-5">
               <span className="text-xs text-gray-600 font-medium">Payable Amount:</span>
               <span className="text-xl font-black text-gray-900">
                 {formatPrice(grandTotal)}

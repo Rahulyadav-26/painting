@@ -54,7 +54,7 @@ export default function AboutPage() {
         <div className="section-container">
           {/* Header Story */}
           <div className="max-w-3xl mx-auto text-center mb-16 sm:mb-20">
-            <span className="inline-block text-xs font-bold text-[#FF7096] uppercase tracking-wider bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full shadow-xs mb-4">
+            <span className="inline-block text-xs font-bold text-[#1F2266] uppercase tracking-wider bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full shadow-xs mb-4">
               Our Studio & Story
             </span>
             <h1
@@ -72,8 +72,8 @@ export default function AboutPage() {
 
           {/* Core Values Pillars */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mb-20 sm:mb-24">
-            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#FFD6E5]">
-              <div className="w-12 h-12 rounded-2xl bg-[#FDE2EE] flex items-center justify-center text-[#FF7096]">
+            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#DCE9EF]">
+              <div className="w-12 h-12 rounded-2xl bg-[#EDF4F7] flex items-center justify-center text-[#1F2266]">
                 <Palette size={24} />
               </div>
               <h3
@@ -88,7 +88,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#FFD6E5]">
+            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#DCE9EF]">
               <div className="w-12 h-12 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-600">
                 <ShieldCheck size={24} />
               </div>
@@ -104,7 +104,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#FFD6E5]">
+            <div className="card blushy-card p-7 sm:p-8 flex flex-col gap-3.5 rounded-3xl bg-white border-[1.5px] border-[#DCE9EF]">
               <div className="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center text-sky-600">
                 <HeartHandshake size={24} />
               </div>
@@ -140,10 +140,10 @@ export default function AboutPage() {
               {artists.map((artist) => (
                 <div
                   key={artist.name}
-                  className="card blushy-card p-6 sm:p-7 rounded-3xl bg-white border-[1.5px] border-[#FFD6E5] flex flex-col gap-4 w-full md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] max-w-sm transition-all duration-300"
+                  className="card blushy-card p-6 sm:p-7 rounded-3xl bg-white border-[1.5px] border-[#DCE9EF] flex flex-col gap-4 w-full md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] max-w-sm transition-all duration-300"
                 >
                   <div className="flex items-center gap-4">
-                    <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-[#FFD6E5] shrink-0 shadow-xs">
+                    <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-[#DCE9EF] shrink-0 shadow-xs">
                       <Image
                         src={artist.avatar}
                         alt={artist.name}
@@ -154,14 +154,14 @@ export default function AboutPage() {
                     </div>
                     <div>
                       <h4 className="font-bold text-base text-gray-900">{artist.name}</h4>
-                      <p className="text-xs text-[#FF7096] font-semibold">{artist.location}</p>
+                      <p className="text-xs text-[#1F2266] font-semibold">{artist.location}</p>
                       <p className="text-[11px] text-gray-500 font-medium">{artist.specialty}</p>
                     </div>
                   </div>
                   <p className="text-xs text-gray-600 leading-relaxed flex-1">{artist.bio}</p>
                   <Link
                     href={`/shop?q=${encodeURIComponent(artist.name)}`}
-                    className="text-xs font-bold text-[#FF7096] hover:text-[#E0659B] flex items-center gap-1 self-start transition-colors"
+                    className="text-xs font-bold text-[#1F2266] hover:text-[#23286B] flex items-center gap-1 self-start transition-colors"
                   >
                     View {artist.name}&apos;s Works →
                   </Link>
@@ -171,7 +171,7 @@ export default function AboutPage() {
           </div>
 
           {/* Studio Banner CTA */}
-          <div className="bg-gradient-to-r from-[#FFA0B4] via-[#FF7096] to-[#E0659B] rounded-3xl p-8 sm:p-14 text-white text-center shadow-lg border border-pink-200">
+          <div className="bg-gradient-to-r from-[#A8D0DE] via-[#1F2266] to-[#23286B] rounded-3xl p-8 sm:p-14 text-white text-center shadow-lg border border-sky-200">
             <Sparkles size={36} className="mx-auto mb-3 opacity-95" />
             <h2
               style={{ fontFamily: "var(--font-display)" }}
@@ -185,7 +185,7 @@ export default function AboutPage() {
             </p>
             <Link
               href="/shop"
-              className="btn-pill bg-white text-[#FF7096] hover:text-[#E0659B] font-bold text-xs px-8 py-3.5 hover:bg-pink-50 shadow-md inline-block transition-transform hover:-translate-y-0.5"
+              className="btn-pill bg-white text-[#1F2266] hover:text-[#23286B] font-bold text-xs px-8 py-3.5 hover:bg-sky-50 shadow-md inline-block transition-transform hover:-translate-y-0.5"
             >
               Explore All Paintings
             </Link>

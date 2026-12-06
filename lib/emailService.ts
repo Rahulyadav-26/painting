@@ -52,11 +52,11 @@ function buildDeliveryEmailHtml(params: {
   const itemsHtml = files
     .map(
       (file) => `
-      <div style="background-color: #FFF5F7; border: 1px solid #FFD6E5; border-radius: 12px; padding: 16px; margin-bottom: 12px;">
+      <div style="background-color: #EDF4F7; border: 1px solid #DCE9EF; border-radius: 12px; padding: 16px; margin-bottom: 12px;">
         <table width="100%" cellpadding="0" cellspacing="0" border="0">
           <tr>
             <td valign="middle">
-              <span style="font-size: 11px; font-weight: 700; color: #FF7096; text-transform: uppercase; letter-spacing: 1px;">Digital Printable Edition</span>
+              <span style="font-size: 11px; font-weight: 700; color: #1F2266; text-transform: uppercase; letter-spacing: 1px;">Digital Printable Edition</span>
               <h4 style="margin: 4px 0 6px 0; font-size: 16px; color: #2B2329; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">${file.title}</h4>
               <p style="margin: 0; font-size: 12px; color: #736B70;">Format: Archival 300 DPI PDF • Certificate of Authenticity Included</p>
             </td>
@@ -80,8 +80,8 @@ function buildDeliveryEmailHtml(params: {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Your Digital Artwork from Minted Whimsy</title>
 </head>
-<body style="margin: 0; padding: 0; background-color: #FAF7F5; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; color: #2B2329;">
-  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #FAF7F5; padding: 40px 16px;">
+<body style="margin: 0; padding: 0; background-color: #F8FAFB; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; color: #2B2329;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F8FAFB; padding: 40px 16px;">
     <tr>
       <td align="center">
         <!-- Main Card Container -->
@@ -89,10 +89,10 @@ function buildDeliveryEmailHtml(params: {
           
           <!-- Banner Header -->
           <tr>
-            <td style="background: linear-gradient(135deg, #FF7096 0%, #FF9EAA 100%); padding: 36px 32px; text-align: center;">
+            <td style="background: linear-gradient(135deg, #1F2266 0%, #FF9EAA 100%); padding: 36px 32px; text-align: center;">
               <p style="margin: 0 0 6px 0; color: #ffffff; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; opacity: 0.95;">Minted Whimsy Atelier</p>
               <h1 style="margin: 0; color: #ffffff; font-size: 26px; font-weight: 700; letter-spacing: -0.5px;">Your Artwork Has Arrived ✨</h1>
-              <p style="margin: 8px 0 0 0; color: #FFF0F4; font-size: 13px;">Official Digital Collector Edition • High-Resolution PDF</p>
+              <p style="margin: 8px 0 0 0; color: #EDF4F7; font-size: 13px;">Official Digital Collector Edition • High-Resolution PDF</p>
             </td>
           </tr>
 
@@ -107,23 +107,23 @@ function buildDeliveryEmailHtml(params: {
               </p>
 
               <!-- Order Summary Pill -->
-              <div style="background-color: #FFF9FA; border: 1px solid #FFE4EC; border-radius: 12px; padding: 14px 18px; margin-bottom: 28px;">
+              <div style="background-color: #FFF9FA; border: 1px solid #EDF4F7; border-radius: 12px; padding: 14px 18px; margin-bottom: 28px;">
                 <table width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
                     <td style="font-size: 12px; color: #736B70;">Order Reference: <strong style="color: #2B2329;">#${order.id}</strong></td>
-                    <td align="right" style="font-size: 12px; color: #736B70;">Delivered To: <strong style="color: #FF7096;">${recipientEmail}</strong></td>
+                    <td align="right" style="font-size: 12px; color: #736B70;">Delivered To: <strong style="color: #1F2266;">${recipientEmail}</strong></td>
                   </tr>
                 </table>
               </div>
 
               <!-- Product Item List -->
-              <h3 style="margin: 0 0 14px 0; font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: #FF7096;">
+              <h3 style="margin: 0 0 14px 0; font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: #1F2266;">
                 Attached Product Files (${files.length})
               </h3>
               ${itemsHtml}
 
               <!-- Printing & Usage Tips Box -->
-              <div style="background-color: #F8F9FA; border-left: 4px solid #FF7096; padding: 16px 20px; border-radius: 4px; margin: 28px 0;">
+              <div style="background-color: #F8F9FA; border-left: 4px solid #1F2266; padding: 16px 20px; border-radius: 4px; margin: 28px 0;">
                 <h4 style="margin: 0 0 6px 0; font-size: 13px; color: #2B2329; font-weight: 700;">🎨 How to Use Your Digital PDF:</h4>
                 <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: #524B50; line-height: 1.7;">
                   <li><strong>Print at Home:</strong> Print on standard A4 or US Letter paper. For best results, select <em>"Actual Size / 100%"</em> and use heavy matte cardstock (120-200 GSM).</li>
@@ -134,7 +134,7 @@ function buildDeliveryEmailHtml(params: {
 
               <!-- Backup Download Button -->
               <div style="text-align: center; margin: 32px 0 16px 0;">
-                <a href="${baseUrl}/account" style="display: inline-block; background: linear-gradient(135deg, #FF7096 0%, #E0659B 100%); color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 700; padding: 14px 32px; border-radius: 999px; box-shadow: 0 4px 14px rgba(255, 112, 150, 0.35);">
+                <a href="${baseUrl}/account" style="display: inline-block; background: linear-gradient(135deg, #1F2266 0%, #23286B 100%); color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 700; padding: 14px 32px; border-radius: 999px; box-shadow: 0 4px 14px rgba(31, 34, 102, 0.35);">
                   View Your Collector Account & Downloads
                 </a>
                 <p style="margin: 8px 0 0 0; font-size: 11px; color: #8A7D7D;">
@@ -155,7 +155,7 @@ function buildDeliveryEmailHtml(params: {
                     </p>
                   </td>
                   <td align="right" valign="bottom">
-                    <span style="font-size: 11px; color: #FF7096; font-weight: 600;">mintedwhimsy.com</span>
+                    <span style="font-size: 11px; color: #1F2266; font-weight: 600;">mintedwhimsy.com</span>
                   </td>
                 </tr>
               </table>
@@ -165,7 +165,7 @@ function buildDeliveryEmailHtml(params: {
 
           <!-- Footer -->
           <tr>
-            <td style="background-color: #FBF8F6; padding: 20px 32px; text-align: center; border-top: 1px solid #F0E8E2;">
+            <td style="background-color: #F8FAFB; padding: 20px 32px; text-align: center; border-top: 1px solid #F0E8E2;">
               <p style="margin: 0; font-size: 11px; color: #9E9498;">
                 This email was sent to ${recipientEmail} because you completed an art purchase on Minted Whimsy Atelier.
               </p>

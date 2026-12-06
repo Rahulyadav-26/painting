@@ -150,8 +150,8 @@ export default function AccountPage() {
   if (isLoading) {
     return (
       <MainLayout>
-        <div className="bg-[#FFF5F7] py-20 min-h-[70vh] flex flex-col items-center justify-center">
-          <div className="w-10 h-10 border-4 border-pink-200 border-t-[#FF7096] rounded-full animate-spin mb-4" />
+        <div className="bg-[#EDF4F7] py-20 min-h-[70vh] flex flex-col items-center justify-center">
+          <div className="w-10 h-10 border-4 border-sky-200 border-t-[#1F2266] rounded-full animate-spin mb-4" />
           <p className="text-xs font-semibold text-gray-500">Checking your atelier credentials...</p>
         </div>
       </MainLayout>
@@ -162,9 +162,9 @@ export default function AccountPage() {
   if (!isAuthenticated || !user) {
     return (
       <MainLayout>
-        <div className="bg-[#FFF5F7] py-16 min-h-[80vh] flex items-center justify-center px-4">
-          <div className="max-w-md w-full bg-white rounded-3xl p-8 sm:p-10 border border-pink-100 shadow-xl text-center">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-tr from-[#FF7096] to-[#FFA0B4] flex items-center justify-center text-white text-3xl mx-auto mb-5 shadow-md">
+        <div className="bg-[#EDF4F7] py-16 min-h-[80vh] flex items-center justify-center px-4">
+          <div className="max-w-md w-full bg-white rounded-3xl p-8 sm:p-10 border border-sky-100 shadow-xl text-center">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-tr from-[#1F2266] to-[#A8D0DE] flex items-center justify-center text-white text-3xl mx-auto mb-5 shadow-md">
               🎨
             </div>
             <h1
@@ -180,7 +180,7 @@ export default function AccountPage() {
             <div className="space-y-3">
               <Link
                 href="/login?redirect=/account"
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#FF7096] to-[#E0659B] text-white font-semibold text-xs shadow-md shadow-pink-200 hover:opacity-95 transition-all flex items-center justify-center gap-2"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#1F2266] to-[#23286B] text-white font-semibold text-xs shadow-md shadow-sky-200 hover:opacity-95 transition-all flex items-center justify-center gap-2"
               >
                 <LogIn size={15} />
                 <span>Sign In to Account</span>
@@ -188,14 +188,14 @@ export default function AccountPage() {
 
               <Link
                 href="/register?redirect=/account"
-                className="w-full py-3.5 px-6 rounded-2xl bg-[#FFF5F7] border border-pink-200 text-gray-800 hover:bg-pink-100 font-semibold text-xs transition-all flex items-center justify-center gap-2"
+                className="w-full py-3.5 px-6 rounded-2xl bg-[#EDF4F7] border border-sky-200 text-gray-800 hover:bg-sky-100 font-semibold text-xs transition-all flex items-center justify-center gap-2"
               >
                 <UserPlus size={15} />
                 <span>Create a New Account</span>
               </Link>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-pink-100 flex items-center justify-center gap-2 text-[11px] text-gray-400">
+            <div className="mt-8 pt-6 border-t border-sky-100 flex items-center justify-center gap-2 text-[11px] text-gray-400">
               <ShieldCheck size={14} className="text-emerald-500" />
               <span>Patron authentication with secure token session</span>
             </div>
@@ -217,11 +217,11 @@ export default function AccountPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 min-h-[80vh]">
+      <div className="bg-[#EDF4F7] py-12 min-h-[80vh]">
         <div className="section-container">
           {/* User Profile Card */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-pink-100 shadow-sm mb-8 flex flex-col sm:flex-row items-center gap-6">
-            <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#FFB6C1] to-[#FF7096] flex items-center justify-center text-white text-3xl font-bold shadow-md shrink-0">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-sky-100 shadow-sm mb-8 flex flex-col sm:flex-row items-center gap-6">
+            <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#C9DEE8] to-[#1F2266] flex items-center justify-center text-white text-3xl font-bold shadow-md shrink-0">
               {userInitial}
             </div>
 
@@ -233,7 +233,7 @@ export default function AccountPage() {
                 >
                   {displayName}
                 </h1>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7096] bg-pink-50 px-2.5 py-0.5 rounded-full border border-pink-100">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#1F2266] bg-sky-50 px-2.5 py-0.5 rounded-full border border-sky-100">
                   Member
                 </span>
               </div>
@@ -245,9 +245,9 @@ export default function AccountPage() {
             <div className="flex items-center gap-3">
               <Link
                 href="/wishlist"
-                className="btn-pill bg-[#FFF8F5] border border-pink-100 text-xs text-gray-700 hover:bg-pink-50 px-4 py-2 flex items-center gap-1.5"
+                className="btn-pill bg-[#F8FAFB] border border-sky-100 text-xs text-gray-700 hover:bg-sky-50 px-4 py-2 flex items-center gap-1.5"
               >
-                <Heart size={14} className="text-[#FF7096]" />
+                <Heart size={14} className="text-[#1F2266]" />
                 Wishlist ({wishlistCount})
               </Link>
 
@@ -263,13 +263,13 @@ export default function AccountPage() {
           </div>
 
           {/* Account Tabs */}
-          <div className="flex items-center gap-2 border-b border-pink-100 pb-3 mb-6 overflow-x-auto">
+          <div className="flex items-center gap-2 border-b border-sky-100 pb-3 mb-6 overflow-x-auto">
             <button
               onClick={() => setActiveTab("orders")}
               className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                 activeTab === "orders"
-                  ? "bg-[#FF7096] text-white shadow-sm"
-                  : "bg-white text-gray-600 hover:bg-pink-50"
+                  ? "bg-[#1F2266] text-white shadow-sm"
+                  : "bg-white text-gray-600 hover:bg-sky-50"
               }`}
             >
               📦 My Art Orders & Downloads ({orders.length})
@@ -278,8 +278,8 @@ export default function AccountPage() {
               onClick={() => setActiveTab("addresses")}
               className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                 activeTab === "addresses"
-                  ? "bg-[#FF7096] text-white shadow-sm"
-                  : "bg-white text-gray-600 hover:bg-pink-50"
+                  ? "bg-[#1F2266] text-white shadow-sm"
+                  : "bg-white text-gray-600 hover:bg-sky-50"
               }`}
             >
               📍 Delivery Addresses
@@ -288,8 +288,8 @@ export default function AccountPage() {
               onClick={() => setActiveTab("membership")}
               className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                 activeTab === "membership"
-                  ? "bg-[#FF7096] text-white shadow-sm"
-                  : "bg-white text-gray-600 hover:bg-pink-50"
+                  ? "bg-[#1F2266] text-white shadow-sm"
+                  : "bg-white text-gray-600 hover:bg-sky-50"
               }`}
             >
               ✨ Collector Perks
@@ -315,13 +315,13 @@ export default function AccountPage() {
           {activeTab === "orders" && (
             <div className="flex flex-col gap-6">
               {ordersLoading ? (
-                <div className="bg-white rounded-3xl p-10 border border-pink-100 text-center">
-                  <div className="w-8 h-8 border-3 border-pink-200 border-t-[#FF7096] rounded-full animate-spin mx-auto mb-3" />
+                <div className="bg-white rounded-3xl p-10 border border-sky-100 text-center">
+                  <div className="w-8 h-8 border-3 border-sky-200 border-t-[#1F2266] rounded-full animate-spin mx-auto mb-3" />
                   <p className="text-xs text-gray-500">Loading your art acquisitions...</p>
                 </div>
               ) : orders.length === 0 ? (
-                <div className="bg-white rounded-3xl p-10 border border-pink-100 text-center max-w-lg mx-auto shadow-sm">
-                  <div className="w-16 h-16 rounded-full bg-pink-50 flex items-center justify-center text-2xl mx-auto mb-3">
+                <div className="bg-white rounded-3xl p-10 border border-sky-100 text-center max-w-lg mx-auto shadow-sm">
+                  <div className="w-16 h-16 rounded-full bg-sky-50 flex items-center justify-center text-2xl mx-auto mb-3">
                     🎨
                   </div>
                   <h3 className="font-bold text-gray-900 text-base mb-1">No Orders Yet</h3>
@@ -350,9 +350,9 @@ export default function AccountPage() {
                   return (
                     <div
                       key={order.id}
-                      className="bg-white rounded-3xl p-6 border border-pink-100 shadow-sm transition-all hover:border-pink-200"
+                      className="bg-white rounded-3xl p-6 border border-sky-100 shadow-sm transition-all hover:border-sky-200"
                     >
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-pink-100 pb-4 mb-4">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-sky-100 pb-4 mb-4">
                         <div>
                           <div className="flex items-center gap-2">
                             <span className="text-xs font-bold text-gray-800 uppercase tracking-wider block font-mono">
@@ -390,7 +390,7 @@ export default function AccountPage() {
                       <div className="space-y-4">
                         {order.items.map((item: any, idx: number) => (
                           <div key={idx} className="flex items-center gap-4">
-                            <div className="relative w-16 h-16 rounded-xl overflow-hidden bg-pink-50 border border-pink-100 shrink-0">
+                            <div className="relative w-16 h-16 rounded-xl overflow-hidden bg-sky-50 border border-sky-100 shrink-0">
                               {item.image ? (
                                 <Image
                                   src={item.image}
@@ -431,16 +431,16 @@ export default function AccountPage() {
                                       rel="noopener noreferrer"
                                       className="inline-flex items-center gap-1 bg-[#2B2329] hover:bg-gray-800 text-white text-[11px] font-semibold px-3 py-1.5 rounded-lg shadow-sm transition-all"
                                     >
-                                      <Download size={11} className="text-[#FF7096]" />
+                                      <Download size={11} className="text-[#1F2266]" />
                                       Download Product PDF
                                     </a>
                                     <button
                                       type="button"
                                       onClick={() => handleResendOrderEmail(order.id)}
                                       disabled={sendingEmailOrderId === order.id}
-                                      className="inline-flex items-center gap-1 bg-white border border-pink-200 hover:bg-pink-50 text-gray-700 text-[11px] font-semibold px-3 py-1.5 rounded-lg transition-all disabled:opacity-50"
+                                      className="inline-flex items-center gap-1 bg-white border border-sky-200 hover:bg-sky-50 text-gray-700 text-[11px] font-semibold px-3 py-1.5 rounded-lg transition-all disabled:opacity-50"
                                     >
-                                      <Mail size={11} className="text-[#FF7096]" />
+                                      <Mail size={11} className="text-[#1F2266]" />
                                       {sendingEmailOrderId === order.id ? "Sending..." : "Resend to Email"}
                                     </button>
                                   </div>
@@ -450,7 +450,7 @@ export default function AccountPage() {
                             {item.slug && (
                               <Link
                                 href={`/product/${item.slug}`}
-                                className="text-xs text-[#FF7096] font-semibold hover:underline flex items-center gap-1 shrink-0"
+                                className="text-xs text-[#1F2266] font-semibold hover:underline flex items-center gap-1 shrink-0"
                               >
                                 View Piece <ExternalLink size={12} />
                               </Link>
@@ -459,10 +459,10 @@ export default function AccountPage() {
                         ))}
                       </div>
 
-                      <div className="mt-4 pt-3 border-t border-pink-50 flex items-center justify-between text-[11px] text-gray-500 flex-wrap gap-2">
+                      <div className="mt-4 pt-3 border-t border-sky-50 flex items-center justify-between text-[11px] text-gray-500 flex-wrap gap-2">
                         {order.shippingAddress && (
                           <span className="flex items-center gap-1">
-                            <Truck size={12} className="text-[#FF7096]" />
+                            <Truck size={12} className="text-[#1F2266]" />
                             Ships to: {order.shippingAddress.address},{" "}
                             {order.shippingAddress.city} {order.shippingAddress.pincode}
                           </span>
@@ -493,7 +493,7 @@ export default function AccountPage() {
                 </div>
                 <button
                   onClick={fetchAdminOrders}
-                  className="text-xs text-[#FF7096] font-semibold hover:underline"
+                  className="text-xs text-[#1F2266] font-semibold hover:underline"
                 >
                   Refresh Ledger
                 </button>
@@ -615,8 +615,8 @@ export default function AccountPage() {
           {activeTab === "addresses" && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {latestShipping ? (
-                <div className="bg-white rounded-3xl p-6 border border-pink-200 shadow-sm relative">
-                  <span className="absolute top-4 right-4 text-[10px] font-bold text-[#FF7096] bg-pink-50 px-2.5 py-1 rounded-full border border-pink-100">
+                <div className="bg-white rounded-3xl p-6 border border-sky-200 shadow-sm relative">
+                  <span className="absolute top-4 right-4 text-[10px] font-bold text-[#1F2266] bg-sky-50 px-2.5 py-1 rounded-full border border-sky-100">
                     Primary Address
                   </span>
                   <h3 className="font-bold text-sm text-gray-900 mb-2">Registered Atelier Shipping</h3>
@@ -643,7 +643,7 @@ export default function AccountPage() {
                   </p>
                 </div>
               ) : (
-                <div className="bg-white rounded-3xl p-8 border border-dashed border-pink-200 text-center col-span-2">
+                <div className="bg-white rounded-3xl p-8 border border-dashed border-sky-200 text-center col-span-2">
                   <p className="text-sm font-medium text-gray-700 mb-1">No Delivery Address Saved Yet</p>
                   <p className="text-xs text-gray-400">
                     Your shipping address will be automatically saved here once you enter it during checkout.
@@ -655,9 +655,9 @@ export default function AccountPage() {
 
           {/* Membership Tab */}
           {activeTab === "membership" && (
-            <div className="bg-white rounded-3xl p-8 border border-pink-100 shadow-sm max-w-xl">
+            <div className="bg-white rounded-3xl p-8 border border-sky-100 shadow-sm max-w-xl">
               <div className="flex items-center gap-3 mb-4">
-                <Sparkles size={24} className="text-[#FF7096]" />
+                <Sparkles size={24} className="text-[#1F2266]" />
                 <h3
                   style={{ fontFamily: "var(--font-display)" }}
                   className="text-xl font-bold text-gray-900"

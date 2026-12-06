@@ -31,8 +31,8 @@ const collectorTiers = [
     desc: "Prominent textured oils and fluid acrylics that anchor modern living spaces.",
     href: "/shop?minPrice=1000&maxPrice=2000",
     icon: Award,
-    iconColor: "#FF7096",
-    iconBg: "#FDE2EE",
+    iconColor: "#1F2266",
+    iconBg: "#EDF4F7",
     artworksCount: "10 Artworks",
   },
   {
@@ -49,7 +49,7 @@ const collectorTiers = [
 
 export default function ShopByPrice() {
   return (
-    <section className="py-20 sm:py-28 bg-[#FFF8FA] border-t border-[#FFD6E5]">
+    <section className="py-20 sm:py-28 bg-[#EDF4F7] border-t border-[#DCE9EF]">
       <div className="container">
         {/* Section Header */}
         <motion.div
@@ -59,7 +59,7 @@ export default function ShopByPrice() {
           transition={{ duration: 0.4 }}
           className="text-center mb-14"
         >
-          <span className="text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
+          <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
             Art Advisory
           </span>
           <h2
@@ -90,7 +90,7 @@ export default function ShopByPrice() {
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
               >
-                <div className="card blushy-card p-7 flex flex-col h-full rounded-3xl bg-white border-[1.5px] border-[#FFD6E5] hover:border-[#FF7096] hover:shadow-xl transition-all duration-300">
+                <div className="card blushy-card p-7 flex flex-col h-full rounded-3xl bg-white border-[1.5px] border-[#DCE9EF] hover:border-[#1F2266] hover:shadow-xl transition-all duration-300">
                   {/* Top Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div
@@ -104,7 +104,7 @@ export default function ShopByPrice() {
                     </span>
                   </div>
 
-                  <p className="text-xs font-bold text-[#FF7096] tracking-wide uppercase mb-1">
+                  <p className="text-xs font-bold text-[#1F2266] tracking-wide uppercase mb-1">
                     {tier.title}
                   </p>
 

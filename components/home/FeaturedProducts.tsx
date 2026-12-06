@@ -23,7 +23,7 @@ export default function FeaturedProducts({ onQuickView }: FeaturedProductsProps)
   }).slice(0, 4);
 
   return (
-    <section className="py-20 sm:py-28 bg-[#FFF8FA]">
+    <section className="py-20 sm:py-28 bg-[#EDF4F7]">
       <div className="container">
         {/* Section Header */}
         <motion.div
@@ -33,7 +33,7 @@ export default function FeaturedProducts({ onQuickView }: FeaturedProductsProps)
           transition={{ duration: 0.4 }}
           className="text-center mb-10"
         >
-          <span className="text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
+          <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
             Exclusively Curated
           </span>
           <h2
@@ -61,7 +61,7 @@ export default function FeaturedProducts({ onQuickView }: FeaturedProductsProps)
                 className={`px-5 py-2 rounded-full text-xs font-bold transition-all ${
                   activeTab === tab
                     ? "bg-[#2B2329] text-white shadow-md"
-                    : "bg-white text-gray-700 border border-[#FFD6E5] hover:border-[#FF7096] hover:bg-[#FDE2EE]/30"
+                    : "bg-white text-gray-700 border border-[#DCE9EF] hover:border-[#1F2266] hover:bg-[#EDF4F7]/30"
                 }`}
               >
                 {tab}

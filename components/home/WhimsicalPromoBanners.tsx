@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 
 export default function WhimsicalPromoBanners() {
   return (
-    <section className="py-12 bg-[#FFF9F6]">
+    <section className="py-12 bg-[#F8FAFB]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Left Promo Card: Shop Planners & Stationery */}
@@ -15,16 +15,16 @@ export default function WhimsicalPromoBanners() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4 }}
-            className="p-8 rounded-3xl bg-gradient-to-br from-[#FFF0F4] via-[#FDE8EF] to-[#FCE2EB] border border-[#F8D2DC] shadow-sm flex flex-col justify-between relative overflow-hidden"
+            className="p-8 rounded-3xl bg-gradient-to-br from-[#EDF4F7] via-[#EDF4F7] to-[#EDF4F7] border border-[#DCE9EF] shadow-sm flex flex-col justify-between relative overflow-hidden"
           >
             <div className="space-y-3 relative z-10">
-              <span className="text-[10px] font-bold text-[#C23D5B] uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full border border-pink-200 inline-block">
+              <span className="text-[10px] font-bold text-[#171B4D] uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full border border-sky-200 inline-block">
                 SHOP ALL CREATIONS ♡
               </span>
-              <h3 className="text-2xl font-serif font-bold text-[#3D272B]">
+              <h3 className="text-2xl font-serif font-bold text-[#1F2430]">
                 Planners, stickers &amp; more
               </h3>
-              <p className="text-xs text-[#6E4E56] leading-relaxed max-w-sm">
+              <p className="text-xs text-[#4B5563] leading-relaxed max-w-sm">
                 Bring a little magic home with digital daily planners, aesthetic note sheets, printable stickers, and relaxing coloring pages!
               </p>
             </div>
@@ -32,7 +32,7 @@ export default function WhimsicalPromoBanners() {
             <div className="pt-6 relative z-10">
               <Link
                 href="/shop"
-                className="inline-flex items-center gap-2 py-3 px-6 rounded-full bg-[#E05D78] hover:bg-[#C23D5B] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:scale-102 transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 py-3 px-6 rounded-full bg-[#23286B] hover:bg-[#171B4D] text-white font-bold text-xs uppercase tracking-wider shadow-md hover:scale-102 transition-all cursor-pointer"
               >
                 <span>VISIT THE SHOP</span>
                 <ArrowRight size={14} />
@@ -57,10 +57,10 @@ export default function WhimsicalPromoBanners() {
               <span className="text-[10px] font-bold text-[#B95D28] uppercase tracking-widest bg-white/80 px-3 py-1 rounded-full border border-amber-200 inline-block">
                 INSTANT ACCESS ♡
               </span>
-              <h3 className="text-2xl font-serif font-bold text-[#3D272B]">
+              <h3 className="text-2xl font-serif font-bold text-[#1F2430]">
                 Immediate digital downloads
               </h3>
-              <p className="text-xs text-[#6E4E56] leading-relaxed max-w-sm">
+              <p className="text-xs text-[#4B5563] leading-relaxed max-w-sm">
                 Every digital file is watermark-free, tablet-compatible with GoodNotes and Notability, and delivered straight to your email.
               </p>
             </div>

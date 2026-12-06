@@ -1,47 +1,47 @@
 @import "tailwindcss";
 
-/* ── Minted Whimsy Art & Atelier Design Tokens ───────────────────────── */
+/* ── Minted Whimsy — Brustro-style Design Tokens ────────────────────── */
 @theme {
-  /* Brand Palette — Minted Whimsy whimsical aesthetic */
-  --color-cream:        #FFFDFB;
-  --color-pink-soft:    #FFF0F3;
-  --color-pink-light:   #FCE2E8;
-  --color-pink-mid:     #F9A8B8;
-  --color-pink-hot:     #F67B92;
-  --color-rose:         #E05D78;
-  --color-rose-dark:    #C23D5B;
-  --color-peach:        #FFF5EE;
-  --color-charcoal:     #3D272B;
-  --color-muted:        #8C7378;
+  /* Brand Palette — deep navy + pale blue, clean e-commerce look */
+  --color-cream:        #FFFFFF;
+  --color-pink-soft:    #EDF4F7;
+  --color-pink-light:   #DCE9EF;
+  --color-pink-mid:     #A8D0DE;
+  --color-pink-hot:     #1F2266;
+  --color-rose:         #23286B;
+  --color-rose-dark:    #171B4D;
+  --color-peach:        #EAF3F7;
+  --color-charcoal:     #1F2430;
+  --color-muted:        #6B7280;
   --color-success:      #10B981;
   --color-white:        #FFFFFF;
-  --color-footer:       #FCE4EC;
+  --color-footer:       #1F2266;
 
   /* Semantic */
-  --color-background:   #FFF9F6;
-  --color-foreground:   #3D272B;
-  --color-primary:      #F67B92;
-  --color-accent:       #E05D78;
+  --color-background:   #FFFFFF;
+  --color-foreground:   #1F2430;
+  --color-primary:      #1F2266;
+  --color-accent:       #23286B;
   --color-surface:      #FFFFFF;
 
-  /* Typography */
-  --font-display: var(--font-display), "Fraunces", Georgia, serif;
+  /* Typography — clean sans everywhere (no serif), like the reference store */
+  --font-display: var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-body:    var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  --font-serif:   var(--font-display), "Fraunces", Georgia, serif;
+  --font-serif:   var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-sans:    var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 
   /* Shadows */
-  --shadow-card:  0 4px 20px rgba(246, 123, 146, 0.10);
-  --shadow-hover: 0 10px 30px rgba(224, 93, 120, 0.16);
-  --shadow-btn:   0 4px 14px rgba(246, 123, 146, 0.35);
+  --shadow-card:  0 2px 12px rgba(31, 34, 102, 0.08);
+  --shadow-hover: 0 10px 30px rgba(31, 34, 102, 0.14);
+  --shadow-btn:   0 4px 14px rgba(31, 34, 102, 0.28);
 }
 
 /* ── Base ──────────────────────────────────────────────────── */
 @layer base {
   html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
   body {
-    background-color: #FFF9F6;
-    color: #3D272B;
+    background-color: #FFFFFF;
+    color: #1F2430;
     font-family: var(--font-body);
     font-size: 0.95rem;
     line-height: 1.65;
@@ -49,7 +49,7 @@
     letter-spacing: -0.011em;
   }
   h1,h2,h3,h4,h5,h6 {
-    font-family: var(--font-display);
+    font-family: var(--font-sans);
     line-height: 1.2;
     letter-spacing: -0.015em;
   }
@@ -59,10 +59,10 @@
   input, select, textarea { font-family: inherit; }
 }
 
-/* ── Container ─────────────────────────────────────────────── */
+/* ── Container — wider, like the reference store (~1400px) ──── */
 .container,
 .section-container {
-  max-width: 1200px;
+  max-width: 1400px;
   margin-inline: auto;
   padding-inline: 1.25rem;
   width: 100%;
@@ -74,21 +74,21 @@
   }
 }
 
-/* ── Blushy Cards ──────────────────────────────────────────── */
+/* ── Cards — white, thin grey border, 16px radius ───────────── */
 .card, .blushy-card {
   background: #FFFFFF;
-  border-radius: 1.75rem;
-  border: 1.5px solid #FFD6E5;
-  box-shadow: 0 4px 20px rgba(244, 143, 177, 0.14);
+  border-radius: 1rem;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 2px 12px rgba(31, 34, 102, 0.07);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .card:hover, .blushy-card:hover {
-  box-shadow: 0 10px 32px rgba(233, 30, 140, 0.20);
+  box-shadow: 0 10px 32px rgba(31, 34, 102, 0.14);
   transform: translateY(-5px);
-  border-color: #FFB6C1;
+  border-color: #A8D0DE;
 }
 
-/* ── Blushy Pill Button ────────────────────────────────────── */
+/* ── Pill Button — solid navy primary ───────────────────────── */
 .btn-pill {
   display: inline-flex;
   align-items: center;
@@ -105,37 +105,38 @@
   white-space: nowrap;
 }
 .btn-primary {
-  background: linear-gradient(135deg, #FFA0B4 0%, #FF7096 100%);
+  background: #1F2266;
   color: white;
-  box-shadow: 0 4px 14px rgba(255, 112, 150, 0.38);
+  box-shadow: 0 4px 14px rgba(31, 34, 102, 0.30);
 }
 .btn-primary:hover {
-  background: linear-gradient(135deg, #FF8DA1 0%, #E0659B 100%);
+  background: #171B4D;
   transform: translateY(-1.5px);
-  box-shadow: 0 6px 20px rgba(224, 101, 155, 0.48);
+  box-shadow: 0 6px 20px rgba(31, 34, 102, 0.38);
 }
 .btn-outline {
   background: white;
-  color: #FF7096;
-  border: 2px solid #FFA0B4;
+  color: #1F2266;
+  border: 1.5px solid #1F2266;
 }
 .btn-outline:hover {
-  background: #FCE7F3;
-  border-color: #FF7096;
+  background: #EDF4F7;
+  border-color: #171B4D;
 }
 
-/* ── Blushy Section Title ─────────────────────────────────── */
+/* ── Section Title — uppercase, centred, flanked by rules ──── */
 .blushy-section-title {
   text-align: center;
   font-family: var(--font-body);
   font-size: 1.75rem;
-  font-weight: 800;
-  color: #FF7096;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #1F2430;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0.6rem;
-  letter-spacing: -0.01em;
 }
 .blushy-divider {
   display: flex;
@@ -147,22 +148,48 @@
 .blushy-divider-line {
   width: 44px;
   height: 1.5px;
-  background-color: #F8A5C2;
+  background-color: #A8D0DE;
   border-radius: 999px;
 }
 .blushy-divider-dot {
   width: 6px;
   height: 6px;
-  background-color: #FF7096;
+  background-color: #1F2266;
   transform: rotate(45deg);
   border-radius: 1px;
 }
 .blushy-section-subtitle {
   text-align: center;
-  color: #8A7D7D;
+  color: #6B7280;
   font-size: 0.9rem;
   margin-top: 0.2rem;
 }
+
+/* ── Section heading (Brustro style) ────────────────────────── */
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  justify-content: center;
+}
+.section-heading::before,
+.section-heading::after {
+  content: "";
+  height: 1px;
+  width: min(120px, 18vw);
+  background: #D1D5DB;
+}
+.section-heading h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: #1F2430;
+}
+
+/* ── Anchor offset for the sticky header ───────────────────── */
+section[id], div[id] { scroll-margin-top: 96px; }
 
 /* ── Marquee ───────────────────────────────────────────────── */
 @keyframes marquee {
@@ -174,8 +201,8 @@
 
 /* ── Scrollbar ─────────────────────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #FDE2EE; }
-::-webkit-scrollbar-thumb { background: #FFA0B4; border-radius: 999px; }
+::-webkit-scrollbar-track { background: #EDF4F7; }
+::-webkit-scrollbar-thumb { background: #A8D0DE; border-radius: 999px; }
 
 /* ── Focus ─────────────────────────────────────────────────── */
-:focus-visible { outline: 2px solid #FF7096; outline-offset: 2px; }
+:focus-visible { outline: 2px solid #1F2266; outline-offset: 2px; }

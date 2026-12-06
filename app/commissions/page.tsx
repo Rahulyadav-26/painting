@@ -26,10 +26,10 @@ export default function CommissionsPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 sm:py-16">
+      <div className="bg-[#EDF4F7] py-12 sm:py-16">
         <div className="section-container">
           <div className="max-w-2xl mx-auto text-center mb-16">
-            <span className="text-xs font-bold text-[#FF69B4] uppercase tracking-widest bg-pink-100 px-3 py-1 rounded-full">
+            <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-sky-100 px-3 py-1 rounded-full">
               Bespoke Artworks
             </span>
             <h1
@@ -70,9 +70,9 @@ export default function CommissionsPage() {
             ].map((s) => (
               <div
                 key={s.step}
-                className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-2"
+                className="bg-white p-6 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-2"
               >
-                <span className="text-2xl font-black text-[#FF69B4]">{s.step}</span>
+                <span className="text-2xl font-black text-[#1F2266]">{s.step}</span>
                 <h3 className="font-bold text-gray-900 text-sm">{s.title}</h3>
                 <p className="text-xs text-gray-600 leading-relaxed">{s.desc}</p>
               </div>
@@ -80,7 +80,7 @@ export default function CommissionsPage() {
           </div>
 
           {/* Form */}
-          <div className="bg-white p-8 sm:p-12 rounded-3xl border border-pink-100 shadow-sm max-w-2xl mx-auto">
+          <div className="bg-white p-8 sm:p-12 rounded-3xl border border-sky-100 shadow-sm max-w-2xl mx-auto">
             {submitted ? (
               <div className="text-center py-8">
                 <CheckCircle2 size={48} className="text-emerald-500 mx-auto mb-4" />
@@ -113,7 +113,7 @@ export default function CommissionsPage() {
                     <select
                       value={artist}
                       onChange={(e) => setArtist(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none"
                     >
                       <option>Any Available Artist</option>
                       <option>Priya Nair (Florals & Portraits)</option>
@@ -129,7 +129,7 @@ export default function CommissionsPage() {
                     <select
                       value={medium}
                       onChange={(e) => setMedium(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none"
                     >
                       <option>Oil on Canvas</option>
                       <option>Watercolour on Archival Paper</option>
@@ -145,7 +145,7 @@ export default function CommissionsPage() {
                   <select
                     value={size}
                     onChange={(e) => setSize(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none"
                   >
                     <option>12×16 in (Small / Intimate)</option>
                     <option>16×20 in (Medium)</option>
@@ -165,7 +165,7 @@ export default function CommissionsPage() {
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
                     placeholder="Tell us what you envision — theme, mood, references, room type..."
-                    className="w-full px-4 py-3 rounded-xl bg-[#FFF8F5] border border-pink-100 focus:outline-none focus:ring-2 focus:ring-[#FF69B4]"
+                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFB] border border-sky-100 focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                   />
                 </div>
 

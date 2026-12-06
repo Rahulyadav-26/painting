@@ -1,190 +1,161 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
-import { Mail, Heart, Phone } from "lucide-react";
-import PreviewLoaderButton from "@/components/ui/PreviewLoaderButton";
+import { Mail, Phone, Check } from "lucide-react";
+
+function InstagramIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+  );
+}
+
+const knowUs = [
+  { href: "/about", label: "About Us" },
+  { href: "/contact", label: "Contact Us" },
+  { href: "/shipping", label: "Shipping & Downloads" },
+  { href: "/faq", label: "FAQ" },
+  { href: "/care", label: "Product Care" },
+  { href: "/terms", label: "Terms and Conditions" },
+];
+
+const yourAccount = [
+  { href: "/account", label: "My Account" },
+  { href: "/account", label: "Orders" },
+  { href: "/wishlist", label: "Wishlist" },
+  { href: "/cart", label: "Cart" },
+  { href: "/login", label: "Log In" },
+  { href: "/register", label: "Register" },
+];
 
 export default function Footer() {
-  return (
-    <footer className="relative bg-[#FCE5EB] text-[#5C3D44] pt-12 pb-8 border-t border-[#F8D2DC] overflow-hidden">
-      {/* Top Scalloped Paper Lace Wave Divider */}
-      <div className="absolute top-0 left-0 right-0 overflow-hidden leading-none z-10 pointer-events-none">
-        <svg
-          viewBox="0 0 1200 24"
-          preserveAspectRatio="none"
-          className="w-full h-6 text-[#FFF9F6] fill-current"
-        >
-          <path d="M0,0 C25,20 50,20 75,0 C100,20 125,20 150,0 C175,20 200,20 225,0 C250,20 275,20 300,0 C325,20 350,20 375,0 C400,20 425,20 450,0 C475,20 500,20 525,0 C550,20 575,20 600,0 C625,20 650,20 675,0 C700,20 725,20 750,0 C775,20 800,20 825,0 C850,20 875,20 900,0 C925,20 950,20 975,0 C1000,20 1025,20 1050,0 C1075,20 1100,20 1125,0 C1150,20 1175,20 1200,0 L1200,24 L0,24 Z" />
-        </svg>
-      </div>
+  const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 pt-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 mb-10">
-          {/* Brand Info (4 cols) */}
-          <div className="lg:col-span-4 space-y-3">
-            <Link href="/" className="flex items-center gap-2 group w-fit">
-              <span className="text-2xl sm:text-3xl font-serif font-bold text-[#3D272B] tracking-tight flex items-center gap-1.5">
-                <span className="italic">Minted Whimsy</span>
-                <span className="text-sm text-[#E05D78]">♡</span>
+  const handleSubscribe = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email.trim()) setSubscribed(true);
+  };
+
+  return (
+    <footer className="bg-[#1F2266] text-white">
+      <div className="container pt-14 pb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          {/* Brand + Newsletter */}
+          <div>
+            <Link href="/" className="leading-none inline-block">
+              <span className="block text-[24px] font-extrabold tracking-tight uppercase text-white">
+                Minted Whimsy
+              </span>
+              <span className="block text-[8.5px] uppercase tracking-[0.3em] text-[#A8D0DE] font-semibold mt-1">
+                Digital Art &amp; Stationery
               </span>
             </Link>
-            <p className="text-[10px] uppercase tracking-[0.24em] font-bold text-[#9E7A82]">
-              Illustration &amp; Art
-            </p>
-            <p className="text-xs text-[#6E4E56] leading-relaxed max-w-xs">
-              Creating whimsical art that tells stories, sparks imagination, and warms hearts.
+            <h4 className="mt-7 text-[13px] font-bold uppercase tracking-wider text-[#A8D0DE]">
+              Our Newsletter
+            </h4>
+            <p className="text-sm text-white/85 mt-2">Sign up to get exclusive offers!</p>
+            {subscribed ? (
+              <p className="mt-3 flex items-center gap-2 text-sm text-[#A8D0DE] font-medium">
+                <Check size={16} /> Thank you for subscribing!
+              </p>
+            ) : (
+              <form onSubmit={handleSubscribe} className="mt-3 flex max-w-xs">
+                <input
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="Email Address"
+                  className="flex-1 min-w-0 h-10 px-3 rounded-l-md bg-white text-sm text-gray-800 placeholder-gray-400 focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  className="h-10 px-4 rounded-r-md bg-[#A8D0DE] text-[#1F2266] text-sm font-bold hover:bg-[#8FC0D4] transition-colors"
+                >
+                  Subscribe
+                </button>
+              </form>
+            )}
+            <p className="text-[13px] text-white/70 leading-relaxed mt-5 max-w-xs">
+              Whimsical digital planners, stickers, coloring pages and art prints — made with love by independent artists.
             </p>
           </div>
 
-          {/* Quick Links (2.5 cols) */}
-          <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#3D272B]">
-              Quick Links
-            </h4>
-            <ul className="space-y-2 text-xs text-[#6E4E56]">
-              <li>
-                <Link href="/about" className="hover:text-[#E05D78] transition-colors">
-                  About Minted Whimsy
-                </Link>
-              </li>
-              <li>
-                <Link href="/#products" className="hover:text-[#E05D78] transition-colors">
-                  Our Products
-                </Link>
-              </li>
-              <li>
-                <Link href="/shop" className="hover:text-[#E05D78] transition-colors">
-                  All Goodies &amp; Art
-                </Link>
-              </li>
-              <li>
-                <Link href="/#contact" className="hover:text-[#E05D78] transition-colors">
-                  Contact Studio
-                </Link>
-              </li>
+          {/* Get to know us */}
+          <div>
+            <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#A8D0DE]">Get To Know Us</h4>
+            <ul className="mt-4 space-y-2.5">
+              {knowUs.map((l) => (
+                <li key={l.href + l.label}>
+                  <Link href={l.href} className="text-sm text-white/90 hover:text-[#A8D0DE] transition-colors">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Shop Categories (2.5 cols) */}
-          <div className="lg:col-span-2 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#3D272B]">
-              Products
-            </h4>
-            <ul className="space-y-2 text-xs text-[#6E4E56]">
-              <li>
-                <Link
-                  href="/shop?category=Planner"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
-                  Planners
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/shop?category=Notes"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
-                  Notes &amp; Sheets
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/shop?category=Stickers"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
-                  Sticker Packs
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/shop?category=Coloring%20pages"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
-                  Coloring Pages
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/shop?category=Painting"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
-                  Paintings
-                </Link>
-              </li>
+          {/* Your account */}
+          <div>
+            <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#A8D0DE]">Your Account</h4>
+            <ul className="mt-4 space-y-2.5">
+              {yourAccount.map((l) => (
+                <li key={l.href + l.label}>
+                  <Link href={l.href} className="text-sm text-white/90 hover:text-[#A8D0DE] transition-colors">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Connect & Social (3 cols) */}
-          <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#3D272B]">
-              Let&apos;s Connect
-            </h4>
-            <div className="flex items-center gap-2.5">
-              <a
-                href="https://instagram.com/mintedwhimsy0"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Instagram"
-                className="w-8 h-8 rounded-full bg-white text-[#E05D78] flex items-center justify-center hover:bg-[#E05D78] hover:text-white transition-all shadow-xs"
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-              </a>
-              <a
-                href="mailto:mintedwhimsy0@gmail.com"
-                aria-label="Email"
-                className="w-8 h-8 rounded-full bg-white text-[#E05D78] flex items-center justify-center hover:bg-[#E05D78] hover:text-white transition-all shadow-xs"
-              >
-                <Mail size={15} />
-              </a>
-              <a
-                href="tel:9926398315"
-                aria-label="Phone"
-                className="w-8 h-8 rounded-full bg-white text-[#E05D78] flex items-center justify-center hover:bg-[#E05D78] hover:text-white transition-all shadow-xs"
-              >
-                <Phone size={15} />
-              </a>
-            </div>
-            <div className="text-[11px] text-[#6E4E56] space-y-0.5 pt-0.5">
-              <p>
-                <a
-                  href="https://instagram.com/mintedwhimsy0"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hover:text-[#E05D78] transition-colors"
-                >
+          {/* Contact us */}
+          <div>
+            <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#A8D0DE]">Contact Us</h4>
+            <div className="mt-4 space-y-4 text-sm">
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#A8D0DE] mb-1">Instagram</p>
+                <a href="https://instagram.com/mintedwhimsy0" target="_blank" rel="noreferrer" className="text-white/90 hover:text-[#A8D0DE]">
                   @mintedwhimsy0
                 </a>
-              </p>
-              <p>
-                <a href="mailto:mintedwhimsy0@gmail.com" className="hover:text-[#E05D78] transition-colors">
+              </div>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#A8D0DE] mb-1">Email</p>
+                <a href="mailto:mintedwhimsy0@gmail.com" className="text-white/90 hover:text-[#A8D0DE]">
                   mintedwhimsy0@gmail.com
                 </a>
-              </p>
-              <p>
-                <a href="tel:9926398315" className="hover:text-[#E05D78] transition-colors font-medium">
-                  +91 9926398315
+              </div>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#A8D0DE] mb-1">Phone</p>
+                <a href="tel:+919926398315" className="text-white/90 hover:text-[#A8D0DE]">
+                  +91 99263 98315
                 </a>
-              </p>
+              </div>
             </div>
-            <p className="text-[11px] text-[#8C626C] italic font-serif flex items-center gap-1 pt-1">
-              <Heart size={11} className="fill-[#E05D78] text-[#E05D78] shrink-0" />
-              Thank you for supporting independent art!
-            </p>
           </div>
         </div>
 
-        {/* Bottom Copyright */}
-        <div className="pt-6 border-t border-[#F8D2DC] flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#9A747D]">
-          <p>© 2026 Minted Whimsy. All rights reserved.</p>
-          <div className="flex items-center gap-4">
-            <Link href="/terms" className="hover:text-[#E05D78]">
-              Terms of Use
-            </Link>
-            <span>•</span>
-            <Link href="/shipping" className="hover:text-[#E05D78]">
-              Shipping &amp; Downloads
-            </Link>
-            <span>•</span>
-            <PreviewLoaderButton />
+        {/* Social row */}
+        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col items-center gap-4">
+          <div className="flex items-center gap-3">
+            <a href="https://instagram.com/mintedwhimsy0" target="_blank" rel="noreferrer" aria-label="Instagram" className="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-white hover:bg-white hover:text-[#1F2266] transition-colors">
+              <InstagramIcon size={16} />
+            </a>
+            <a href="mailto:mintedwhimsy0@gmail.com" aria-label="Email" className="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-white hover:bg-white hover:text-[#1F2266] transition-colors">
+              <Mail size={16} />
+            </a>
+            <a href="tel:+919926398315" aria-label="Phone" className="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-white hover:bg-white hover:text-[#1F2266] transition-colors">
+              <Phone size={16} />
+            </a>
           </div>
+          <p className="text-[13px] text-white/70 text-center">
+            Copyright 2026. Minted Whimsy | All Rights Reserved
+          </p>
         </div>
       </div>
     </footer>

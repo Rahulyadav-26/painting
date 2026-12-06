@@ -110,13 +110,13 @@ function ShopContent() {
     sortBy !== "featured";
 
   return (
-    <div className="py-10 bg-[#FFF5F7] min-h-[80vh]">
+    <div className="py-10 bg-[#EDF4F7] min-h-[80vh]">
       <div className="section-container">
         {/* Header Title */}
         <div className="text-center mb-8">
           <h1
             style={{ fontFamily: "var(--font-body)" }}
-            className="text-3xl sm:text-4xl font-bold text-[#E05D78] flex items-center justify-center gap-2"
+            className="text-3xl sm:text-4xl font-bold text-[#23286B] flex items-center justify-center gap-2"
           >
             ✨ Whimsical Atelier Shop
           </h1>
@@ -127,7 +127,7 @@ function ShopContent() {
         </div>
 
         {/* Search & Sort Controls Bar */}
-        <div className="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-pink-100 mb-8 flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
+        <div className="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-sky-100 mb-8 flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
           {/* Search Input */}
           <div className="relative flex-1 max-w-md">
             <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" />
@@ -136,7 +136,7 @@ function ShopContent() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search by title, artist, style, or tag..."
-              className="w-full pl-11 pr-10 py-2.5 rounded-full bg-[#FFF8F5] border border-pink-100 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF69B4]"
+              className="w-full pl-11 pr-10 py-2.5 rounded-full bg-[#F8FAFB] border border-sky-100 text-sm focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
             />
             {searchQuery && (
               <button
@@ -154,8 +154,8 @@ function ShopContent() {
               onClick={() => setSaleOnly((v) => !v)}
               className={`btn-pill text-xs px-3.5 py-2 ${
                 saleOnly
-                  ? "bg-[#FF69B4] text-white"
-                  : "bg-[#FFF8F5] text-gray-700 border border-pink-100 hover:bg-pink-50"
+                  ? "bg-[#1F2266] text-white"
+                  : "bg-[#F8FAFB] text-gray-700 border border-sky-100 hover:bg-sky-50"
               }`}
             >
               🔥 On Sale
@@ -166,14 +166,14 @@ function ShopContent() {
               className={`btn-pill text-xs px-3.5 py-2 ${
                 inStockOnly
                   ? "bg-[#3FA66B] text-white"
-                  : "bg-[#FFF8F5] text-gray-700 border border-pink-100 hover:bg-pink-50"
+                  : "bg-[#F8FAFB] text-gray-700 border border-sky-100 hover:bg-sky-50"
               }`}
             >
               🌿 In Stock
             </button>
 
             {/* Sort Select */}
-            <div className="flex items-center gap-1.5 bg-[#FFF8F5] border border-pink-100 rounded-full px-3 py-1.5">
+            <div className="flex items-center gap-1.5 bg-[#F8FAFB] border border-sky-100 rounded-full px-3 py-1.5">
               <ArrowUpDown size={14} className="text-gray-500" />
               <select
                 value={sortBy}
@@ -191,7 +191,7 @@ function ShopContent() {
             {/* Mobile Filter toggle */}
             <button
               onClick={() => setMobileFilterOpen((v) => !v)}
-              className="md:hidden flex items-center gap-1.5 bg-[#FFF8F5] border border-pink-100 rounded-full px-3.5 py-2 text-xs font-semibold text-[#FF69B4]"
+              className="md:hidden flex items-center gap-1.5 bg-[#F8FAFB] border border-sky-100 rounded-full px-3.5 py-2 text-xs font-semibold text-[#1F2266]"
             >
               <SlidersHorizontal size={14} />
               Filters
@@ -207,8 +207,8 @@ function ShopContent() {
               onClick={() => setSelectedCategory(cat.id)}
               className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                 selectedCategory === cat.id
-                  ? "bg-gradient-to-r from-[#F67B92] to-[#E05D78] text-white shadow-xs"
-                  : "bg-white text-gray-700 border border-[#EBE8E3] hover:border-[#F67B92] hover:text-[#E05D78]"
+                  ? "bg-gradient-to-r from-[#3B4096] to-[#23286B] text-white shadow-xs"
+                  : "bg-white text-gray-700 border border-[#EBE8E3] hover:border-[#3B4096] hover:text-[#23286B]"
               }`}
             >
               {cat.label}
@@ -218,7 +218,7 @@ function ShopContent() {
 
         {/* Medium Chips - Desktop & Mobile collapsible */}
         <div className={`mb-8 ${mobileFilterOpen ? "block" : "hidden md:block"}`}>
-          <div className="flex items-center gap-2 flex-wrap bg-white/70 p-3 rounded-2xl border border-pink-50">
+          <div className="flex items-center gap-2 flex-wrap bg-white/70 p-3 rounded-2xl border border-sky-50">
             <span className="text-xs font-semibold text-gray-500 pl-2">Medium:</span>
             {ALL_MEDIUMS.map((med) => (
               <button
@@ -226,8 +226,8 @@ function ShopContent() {
                 onClick={() => setSelectedMedium(med)}
                 className={`px-3 py-1 rounded-full text-[11px] font-medium transition-all ${
                   selectedMedium === med
-                    ? "bg-[#D6657E] text-white"
-                    : "bg-white text-gray-600 border border-pink-100 hover:bg-pink-50"
+                    ? "bg-[#2A2F7A] text-white"
+                    : "bg-white text-gray-600 border border-sky-100 hover:bg-sky-50"
                 }`}
               >
                 {med}
@@ -237,7 +237,7 @@ function ShopContent() {
             {hasActiveFilters && (
               <button
                 onClick={resetFilters}
-                className="ml-auto text-xs text-[#FF69B4] font-medium hover:underline flex items-center gap-1 px-2"
+                className="ml-auto text-xs text-[#1F2266] font-medium hover:underline flex items-center gap-1 px-2"
               >
                 <X size={12} /> Clear all
               </button>
@@ -248,14 +248,14 @@ function ShopContent() {
         {/* Results Info */}
         <div className="flex items-center justify-between mb-6 px-1">
           <p className="text-xs font-medium text-gray-500">
-            Showing <span className="font-bold text-[#FF69B4]">{filteredProducts.length}</span>{" "}
+            Showing <span className="font-bold text-[#1F2266]">{filteredProducts.length}</span>{" "}
             {filteredProducts.length === 1 ? "artwork" : "artworks"}
             {selectedCategory !== "All" && ` in ${selectedCategory}`}
           </p>
           {hasActiveFilters && (
             <button
               onClick={resetFilters}
-              className="text-xs text-[#FF69B4] font-semibold hover:underline"
+              className="text-xs text-[#1F2266] font-semibold hover:underline"
             >
               Reset Filters
             </button>
@@ -301,7 +301,7 @@ export default function ShopPage() {
       <Suspense
         fallback={
           <div className="min-h-[70vh] flex items-center justify-center">
-            <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#FF69B4]" />
+            <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#1F2266]" />
           </div>
         }
       >

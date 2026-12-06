@@ -17,25 +17,25 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary: [
-    "bg-gradient-to-r from-[#F4B6C2] to-[#D6657E]",
+    "bg-gradient-to-r from-[#A8D0DE] to-[#2A2F7A]",
     "text-white font-semibold",
-    "shadow-[0_2px_16px_rgba(214,101,126,0.35)]",
-    "hover:shadow-[0_4px_24px_rgba(214,101,126,0.45)]",
+    "shadow-[0_2px_16px_rgba(31,34,102,0.35)]",
+    "hover:shadow-[0_4px_24px_rgba(31,34,102,0.45)]",
     "hover:brightness-105",
     "active:scale-[0.98]",
   ].join(" "),
 
   secondary: [
-    "bg-[#FFF8F5] border-2 border-[#F4B6C2]",
-    "text-[#D6657E] font-semibold",
-    "hover:bg-[#FFE3DC]",
+    "bg-[#F8FAFB] border-2 border-[#A8D0DE]",
+    "text-[#2A2F7A] font-semibold",
+    "hover:bg-[#EAF3F7]",
     "active:scale-[0.98]",
   ].join(" "),
 
   ghost: [
     "bg-transparent",
     "text-[#7A6F6F] font-medium",
-    "hover:bg-[#FFE3DC] hover:text-[#D6657E]",
+    "hover:bg-[#EAF3F7] hover:text-[#2A2F7A]",
     "active:scale-[0.98]",
   ].join(" "),
 };
@@ -67,7 +67,7 @@ export default function Button({
       className={cn(
         "inline-flex items-center justify-center rounded-full",
         "transition-all duration-300 ease-in-out",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D6657E] focus-visible:ring-offset-2",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2A2F7A] focus-visible:ring-offset-2",
         "disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none",
         variantStyles[variant],
         sizeStyles[size],

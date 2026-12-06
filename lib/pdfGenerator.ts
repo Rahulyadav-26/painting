@@ -98,7 +98,7 @@ export async function generateProductPdf(
   const fontSerifBold = await doc.embedFont(StandardFonts.TimesRomanBold);
 
   // Brand Palette
-  const colorRoseGold = rgb(0.85, 0.35, 0.52); // #D95985
+  const colorRoseGold = rgb(0.85, 0.35, 0.52); // #2A2F7A
   const colorDeepText = rgb(0.17, 0.14, 0.16); // #2B2329
   const colorMuted = rgb(0.45, 0.42, 0.44); // #736B70
   const colorBorder = rgb(0.88, 0.76, 0.65); // Warm Gold / Sand

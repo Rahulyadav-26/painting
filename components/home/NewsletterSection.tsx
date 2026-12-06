@@ -28,7 +28,7 @@ export default function NewsletterSection() {
   return (
     <section className="py-20 relative overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#D6657E] via-[#F4B6C2] to-[#FFE3DC]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#2A2F7A] via-[#A8D0DE] to-[#EAF3F7]" />
       <div
         className="absolute inset-0 opacity-20"
         style={{

@@ -8,8 +8,8 @@ const perks = [
     icon: Truck,
     title: "Free Shipping",
     description: "Free delivery on orders above ₹500.",
-    color: "#D6657E",
-    bg: "#FFE3DC",
+    color: "#2A2F7A",
+    bg: "#EAF3F7",
   },
   {
     icon: ShieldCheck,
@@ -36,7 +36,7 @@ const perks = [
 
 export default function PerksBar() {
   return (
-    <section className="py-14 bg-white border-y border-[#FFE3DC]">
+    <section className="py-14 bg-white border-y border-[#EAF3F7]">
       <div className="section-container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {perks.map((perk, i) => {
           const Icon = perk.icon;

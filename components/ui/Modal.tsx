@@ -75,7 +75,7 @@ export default function Modal({
             transition={{ type: "spring", damping: 28, stiffness: 350 }}
             className={cn(
               "fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2",
-              "w-[calc(100%-2rem)] bg-[#FFF8F5] rounded-2xl shadow-2xl",
+              "w-[calc(100%-2rem)] bg-[#F8FAFB] rounded-2xl shadow-2xl",
               "z-50 flex flex-col max-h-[90dvh] overflow-hidden",
               sizeClass[size],
               className
@@ -83,7 +83,7 @@ export default function Modal({
           >
             {/* Header */}
             {title && (
-              <div className="flex items-center justify-between px-6 py-4 border-b border-[#FFE3DC]">
+              <div className="flex items-center justify-between px-6 py-4 border-b border-[#EAF3F7]">
                 <h3
                   id="modal-title"
                   style={{ fontFamily: "var(--font-display)" }}
@@ -94,7 +94,7 @@ export default function Modal({
                 <button
                   onClick={onClose}
                   aria-label="Close modal"
-                  className="p-1.5 rounded-full hover:bg-[#FFE3DC] text-[#7A6F6F] hover:text-[#D6657E] transition-colors"
+                  className="p-1.5 rounded-full hover:bg-[#EAF3F7] text-[#7A6F6F] hover:text-[#2A2F7A] transition-colors"
                 >
                   <X size={18} />
                 </button>

@@ -1,15 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import PageLoadingOverlay from "@/components/ui/PageLoadingOverlay";
 import "./globals.css";
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-  style: ["normal", "italic"],
-  axes: ["opsz", "SOFT", "WONK"],
-});
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -44,15 +36,12 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FF7096",
+  themeColor: "#1F2266",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${fraunces.variable} ${jakarta.variable}`}
-    >
+    <html lang="en" className={`${jakarta.variable}`}>
       <body>
         <PageLoadingOverlay />
         {children}

@@ -50,8 +50,8 @@ export default function WhimsicalProducts() {
                 onClick={() => setActiveCategory(tab.id)}
                 className={`shrink-0 px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer ${
                   isActive
-                    ? "bg-gradient-to-r from-[#F67B92] to-[#E05D78] text-white shadow-xs"
-                    : "bg-white text-[#4A4547] border border-[#EBE8E3] hover:border-[#F67B92] hover:text-[#E05D78]"
+                    ? "bg-gradient-to-r from-[#3B4096] to-[#23286B] text-white shadow-xs"
+                    : "bg-white text-[#4A4547] border border-[#EBE8E3] hover:border-[#3B4096] hover:text-[#23286B]"
                 }`}
               >
                 {tab.label}
@@ -93,7 +93,7 @@ export default function WhimsicalProducts() {
         <div className="text-center mt-12 sm:mt-14">
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 py-3 px-7 rounded-xl bg-white border border-[#DCD7D0] hover:border-[#F67B92] text-[#2D2A2B] hover:text-[#E05D78] font-semibold text-xs sm:text-sm transition-all shadow-xs cursor-pointer"
+            className="inline-flex items-center gap-2 py-3 px-7 rounded-xl bg-white border border-[#DCD7D0] hover:border-[#3B4096] text-[#2D2A2B] hover:text-[#23286B] font-semibold text-xs sm:text-sm transition-all shadow-xs cursor-pointer"
           >
             <span>View All Atelier Goods</span>
             <ArrowRight size={14} />

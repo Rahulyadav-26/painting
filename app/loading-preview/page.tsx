@@ -13,29 +13,29 @@ export default function LoadingPreviewPage() {
   return (
     <div className="min-h-screen relative bg-[#FFF2F5]">
       {/* Floating control dock for testing */}
-      <div className="fixed top-4 left-1/2 -translate-x-1/2 z-[10000] flex items-center gap-3 bg-white/80 backdrop-blur-md px-4 py-2 rounded-full border border-[#FFD6E5] shadow-lg text-xs">
+      <div className="fixed top-4 left-1/2 -translate-x-1/2 z-[10000] flex items-center gap-3 bg-white/80 backdrop-blur-md px-4 py-2 rounded-full border border-[#DCE9EF] shadow-lg text-xs">
         <Link
           href="/"
-          className="flex items-center gap-1.5 text-[#7A6F6F] hover:text-[#D6657E] font-medium transition-colors"
+          className="flex items-center gap-1.5 text-[#7A6F6F] hover:text-[#2A2F7A] font-medium transition-colors"
         >
           <ArrowLeft size={14} />
           Back to Store
         </Link>
-        <span className="text-[#FFD6E5]">|</span>
+        <span className="text-[#DCE9EF]">|</span>
         <button
           onClick={() => setKey((k) => k + 1)}
-          className="flex items-center gap-1 text-[#D6657E] hover:text-[#C2185B] font-semibold cursor-pointer"
+          className="flex items-center gap-1 text-[#2A2F7A] hover:text-[#171B4D] font-semibold cursor-pointer"
         >
           <RotateCcw size={13} />
           Replay
         </button>
-        <span className="text-[#FFD6E5]">|</span>
+        <span className="text-[#DCE9EF]">|</span>
         <label className="flex items-center gap-1.5 text-[#7A6F6F] cursor-pointer">
           <input
             type="checkbox"
             checked={cyclePhrases}
             onChange={(e) => setCyclePhrases(e.target.checked)}
-            className="accent-[#FF7096] rounded"
+            className="accent-[#1F2266] rounded"
           />
           Art Quotes
         </label>
@@ -44,7 +44,7 @@ export default function LoadingPreviewPage() {
             type="checkbox"
             checked={showProgress}
             onChange={(e) => setShowProgress(e.target.checked)}
-            className="accent-[#FF7096] rounded"
+            className="accent-[#1F2266] rounded"
           />
           Progress Bar
         </label>

@@ -73,7 +73,7 @@ const curatedGenres = [
 
 export default function CategoryGrid() {
   return (
-    <section className="py-20 sm:py-28 bg-[#FDE2EE]/40 border-t border-[#FFD6E5]">
+    <section className="py-20 sm:py-28 bg-[#EDF4F7]/40 border-t border-[#DCE9EF]">
       <div className="container">
         {/* Editorial Section Header */}
         <motion.div
@@ -83,7 +83,7 @@ export default function CategoryGrid() {
           transition={{ duration: 0.4 }}
           className="text-center mb-14"
         >
-          <span className="text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
+          <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
             Curated Collections
           </span>
           <h2
@@ -115,7 +115,7 @@ export default function CategoryGrid() {
             >
               <Link
                 href={`/shop?category=${encodeURIComponent(genre.category)}`}
-                className="relative block h-72 sm:h-80 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl border-[1.5px] border-[#FFD6E5] hover:border-[#FF7096] transition-all duration-500"
+                className="relative block h-72 sm:h-80 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl border-[1.5px] border-[#DCE9EF] hover:border-[#1F2266] transition-all duration-500"
               >
                 {/* Background Artwork Image */}
                 <Image
@@ -140,14 +140,14 @@ export default function CategoryGrid() {
                 <div className="absolute bottom-0 inset-x-0 p-5 z-10 flex flex-col justify-end text-left">
                   <h3
                     style={{ fontFamily: "var(--font-display)" }}
-                    className="text-xl sm:text-2xl font-bold text-white mb-1 leading-snug group-hover:text-[#FFD6E5] transition-colors"
+                    className="text-xl sm:text-2xl font-bold text-white mb-1 leading-snug group-hover:text-[#DCE9EF] transition-colors"
                   >
                     {genre.name}
                   </h3>
                   <p className="text-xs text-white/80 line-clamp-2 mb-3 font-light">
                     {genre.description}
                   </p>
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#FFD6E5] group-hover:translate-x-1 transition-transform">
+                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#DCE9EF] group-hover:translate-x-1 transition-transform">
                     <span>Explore Genre</span>
                     <ArrowRight size={13} />
                   </div>

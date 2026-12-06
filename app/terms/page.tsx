@@ -10,7 +10,7 @@ export const metadata = {
 export default function TermsPage() {
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 sm:py-16">
+      <div className="bg-[#EDF4F7] py-12 sm:py-16">
         <div className="section-container max-w-3xl">
           <div className="text-center mb-12">
             <h1
@@ -22,7 +22,7 @@ export default function TermsPage() {
             <p className="text-xs text-gray-500 mt-2">Last updated: October 2026</p>
           </div>
 
-          <div className="bg-white p-8 sm:p-12 rounded-3xl border border-pink-100 shadow-sm space-y-8 text-xs text-gray-600 leading-relaxed">
+          <div className="bg-white p-8 sm:p-12 rounded-3xl border border-sky-100 shadow-sm space-y-8 text-xs text-gray-600 leading-relaxed">
             <section>
               <h2 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-2">
                 1. Authenticity & Originality Warranty

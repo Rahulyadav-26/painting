@@ -52,7 +52,7 @@ export default function ProductDetailPage({ params }: PageProps) {
   if (!product) {
     return (
       <MainLayout>
-        <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-6 bg-[#FFF5F7]">
+        <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-6 bg-[#EDF4F7]">
           <div className="text-6xl mb-4">🖼️</div>
           <h1
             style={{ fontFamily: "var(--font-display)" }}
@@ -109,21 +109,21 @@ export default function ProductDetailPage({ params }: PageProps) {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-8 sm:py-12">
+      <div className="bg-[#EDF4F7] py-8 sm:py-12">
         <div className="section-container">
           {/* Breadcrumb Navigation */}
           <nav className="flex items-center gap-2 text-xs text-gray-500 mb-6">
-            <Link href="/" className="hover:text-[#FF69B4] transition-colors">
+            <Link href="/" className="hover:text-[#1F2266] transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link href="/shop" className="hover:text-[#FF69B4] transition-colors">
+            <Link href="/shop" className="hover:text-[#1F2266] transition-colors">
               Shop
             </Link>
             <span>/</span>
             <Link
               href={`/shop?category=${product.category}`}
-              className="hover:text-[#FF69B4] transition-colors"
+              className="hover:text-[#1F2266] transition-colors"
             >
               {product.category}
             </Link>
@@ -146,7 +146,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                       onClick={() => setActiveImageIndex(idx)}
                       className={`relative w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border-2 transition-all shrink-0 ${
                         activeImageIndex === idx
-                          ? "border-[#FF69B4] scale-95 shadow-md"
+                          ? "border-[#1F2266] scale-95 shadow-md"
                           : "border-transparent opacity-70 hover:opacity-100"
                       }`}
                     >
@@ -163,7 +163,7 @@ export default function ProductDetailPage({ params }: PageProps) {
               )}
 
               {/* Main Artwork Image Preview */}
-              <div className="relative flex-1 aspect-square sm:aspect-[4/3] rounded-3xl overflow-hidden bg-white shadow-lg border border-pink-100">
+              <div className="relative flex-1 aspect-square sm:aspect-[4/3] rounded-3xl overflow-hidden bg-white shadow-lg border border-sky-100">
                 <Image
                   src={product.images[activeImageIndex] || product.images[0]}
                   alt={product.title}
@@ -176,19 +176,19 @@ export default function ProductDetailPage({ params }: PageProps) {
                 {/* Badges */}
                 <div className="absolute top-4 left-4 flex flex-col gap-2">
                   {product.isComingSoon ? (
-                    <span className="bg-gradient-to-r from-[#FF7096] to-[#E05D78] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5 uppercase tracking-wider">
+                    <span className="bg-gradient-to-r from-[#1F2266] to-[#23286B] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5 uppercase tracking-wider">
                       <Sparkles size={12} className="text-yellow-200" />
                       Coming Soon
                     </span>
                   ) : (
                     <>
                       {discountPct && (
-                        <span className="bg-[#FF69B4] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                        <span className="bg-[#1F2266] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
                           {discountPct}% OFF
                         </span>
                       )}
                       {product.isNew && (
-                        <span className="bg-[#D6657E] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                        <span className="bg-[#2A2F7A] text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
                           NEW ORIGINAL
                         </span>
                       )}
@@ -212,8 +212,8 @@ export default function ProductDetailPage({ params }: PageProps) {
                     size={20}
                     className={
                       isWished
-                        ? "text-[#FF69B4] fill-[#FF69B4]"
-                        : "text-gray-400 hover:text-[#FF69B4]"
+                        ? "text-[#1F2266] fill-[#1F2266]"
+                        : "text-gray-400 hover:text-[#1F2266]"
                     }
                   />
                 </button>
@@ -224,7 +224,7 @@ export default function ProductDetailPage({ params }: PageProps) {
             <div className="lg:col-span-5 flex flex-col gap-5">
               {/* Category & Artist */}
               <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#FF69B4] bg-pink-50 px-3 py-1 rounded-full border border-pink-100">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#1F2266] bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
                   {product.category}
                 </span>
                 <span className="text-xs text-gray-500">
@@ -261,10 +261,10 @@ export default function ProductDetailPage({ params }: PageProps) {
               </div>
 
               {/* Price Block */}
-              <div className="flex items-baseline gap-3 py-2 border-y border-pink-100">
+              <div className="flex items-baseline gap-3 py-2 border-y border-sky-100">
                 {product.salePrice ? (
                   <>
-                    <span className="text-3xl font-extrabold text-[#D6657E]">
+                    <span className="text-3xl font-extrabold text-[#2A2F7A]">
                       {formatPrice(product.salePrice, product.currency)}
                     </span>
                     <span className="text-base text-gray-400 line-through">
@@ -283,15 +283,15 @@ export default function ProductDetailPage({ params }: PageProps) {
               </div>
 
               {/* No returns policy tag */}
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-100 text-[#C23D5B] text-xs font-semibold self-start">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-sky-100 text-[#171B4D] text-xs font-semibold self-start">
                 <span>No returns</span>
               </div>
 
               {/* Delivery Medium Selector */}
-              <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-pink-100 shadow-xs space-y-2.5">
+              <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-sky-100 shadow-xs space-y-2.5">
                 <div className="flex items-center justify-between">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-gray-800 flex items-center gap-1.5">
-                    <Sparkles size={13} className="text-[#FF7096]" />
+                    <Sparkles size={13} className="text-[#1F2266]" />
                     Choose Delivery Medium
                   </span>
                 </div>
@@ -302,8 +302,8 @@ export default function ProductDetailPage({ params }: PageProps) {
                     onClick={() => setDeliveryOption("digital")}
                     className={`p-3 rounded-xl border text-left transition-all cursor-pointer ${
                       deliveryOption === "digital"
-                        ? "border-[#FF7096] bg-[#FFF0F4] ring-2 ring-[#FF7096]/20 shadow-xs"
-                        : "border-gray-200 bg-gray-50/50 hover:bg-white hover:border-pink-200"
+                        ? "border-[#1F2266] bg-[#EDF4F7] ring-2 ring-[#1F2266]/20 shadow-xs"
+                        : "border-gray-200 bg-gray-50/50 hover:bg-white hover:border-sky-200"
                     }`}
                   >
                     <div className="flex items-center justify-between">
@@ -311,7 +311,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                         <span>📱</span> Digital Delivery
                       </span>
                       {deliveryOption === "digital" && (
-                        <span className="w-4 h-4 rounded-full bg-[#FF7096] text-white flex items-center justify-center text-[10px] font-bold">
+                        <span className="w-4 h-4 rounded-full bg-[#1F2266] text-white flex items-center justify-center text-[10px] font-bold">
                           ✓
                         </span>
                       )}
@@ -326,8 +326,8 @@ export default function ProductDetailPage({ params }: PageProps) {
                     onClick={() => setDeliveryOption("physical")}
                     className={`p-3 rounded-xl border text-left transition-all cursor-pointer ${
                       deliveryOption === "physical"
-                        ? "border-[#FF7096] bg-[#FFF0F4] ring-2 ring-[#FF7096]/20 shadow-xs"
-                        : "border-gray-200 bg-gray-50/50 hover:bg-white hover:border-pink-200"
+                        ? "border-[#1F2266] bg-[#EDF4F7] ring-2 ring-[#1F2266]/20 shadow-xs"
+                        : "border-gray-200 bg-gray-50/50 hover:bg-white hover:border-sky-200"
                     }`}
                   >
                     <div className="flex items-center justify-between">
@@ -335,7 +335,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                         <span>📦</span> Physical Delivery
                       </span>
                       {deliveryOption === "physical" && (
-                        <span className="w-4 h-4 rounded-full bg-[#FF7096] text-white flex items-center justify-center text-[10px] font-bold">
+                        <span className="w-4 h-4 rounded-full bg-[#1F2266] text-white flex items-center justify-center text-[10px] font-bold">
                           ✓
                         </span>
                       )}
@@ -349,7 +349,7 @@ export default function ProductDetailPage({ params }: PageProps) {
 
               {/* Artwork Dimensions Pill */}
               <div className="text-xs">
-                <div className="bg-white p-3 rounded-xl border border-pink-50 flex items-center justify-between">
+                <div className="bg-white p-3 rounded-xl border border-sky-50 flex items-center justify-between">
                   <span className="text-gray-400 text-[10px] uppercase font-bold">
                     Dimensions
                   </span>
@@ -377,7 +377,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                 <span
                   className={`w-2.5 h-2.5 rounded-full ${
                     product.isComingSoon
-                      ? "bg-[#FF7096] animate-pulse"
+                      ? "bg-[#1F2266] animate-pulse"
                       : product.inStock
                       ? "bg-emerald-500 animate-pulse"
                       : "bg-gray-400"
@@ -394,15 +394,15 @@ export default function ProductDetailPage({ params }: PageProps) {
 
               {/* Quantity & CTA Buttons or Coming Soon Box */}
               {product.isComingSoon ? (
-                <div className="bg-gradient-to-r from-[#FFF2F6] to-[#FFF8FA] border border-[#FFD6E5] rounded-3xl p-5 sm:p-6 text-center space-y-3 mt-1 shadow-xs">
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFD6E5]/60 text-[#C23D5B] text-xs font-bold uppercase tracking-wider">
-                    <Sparkles size={12} className="text-[#FF7096]" />
+                <div className="bg-gradient-to-r from-[#EDF4F7] to-[#EDF4F7] border border-[#DCE9EF] rounded-3xl p-5 sm:p-6 text-center space-y-3 mt-1 shadow-xs">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#DCE9EF]/60 text-[#171B4D] text-xs font-bold uppercase tracking-wider">
+                    <Sparkles size={12} className="text-[#1F2266]" />
                     Coming Soon ♡
                   </div>
                   <h3 className="text-base sm:text-lg font-bold text-[#2B2329]">
                     This collection is currently in creation!
                   </h3>
-                  <p className="text-xs text-[#7A5A62] max-w-md mx-auto leading-relaxed">
+                  <p className="text-xs text-[#6B7280] max-w-md mx-auto leading-relaxed">
                     We are putting the final touches on this digital edition. Save it to your wishlist to be first in line when it drops!
                   </p>
                   <button
@@ -423,10 +423,10 @@ export default function ProductDetailPage({ params }: PageProps) {
                 <div className="flex flex-col gap-3 pt-2">
                   <div className="flex items-center gap-3">
                     <span className="text-xs font-semibold text-gray-600">Quantity:</span>
-                    <div className="flex items-center border border-pink-200 bg-white rounded-full px-3 py-1">
+                    <div className="flex items-center border border-sky-200 bg-white rounded-full px-3 py-1">
                       <button
                         onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                        className="text-gray-600 hover:text-[#FF69B4] px-1 font-bold text-sm"
+                        className="text-gray-600 hover:text-[#1F2266] px-1 font-bold text-sm"
                         disabled={quantity <= 1}
                       >
                         -
@@ -434,7 +434,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                       <span className="px-3 font-semibold text-xs text-gray-800">{quantity}</span>
                       <button
                         onClick={() => setQuantity((q) => q + 1)}
-                        className="text-gray-600 hover:text-[#FF69B4] px-1 font-bold text-sm"
+                        className="text-gray-600 hover:text-[#1F2266] px-1 font-bold text-sm"
                       >
                         +
                       </button>
@@ -467,14 +467,14 @@ export default function ProductDetailPage({ params }: PageProps) {
               {/* Share button */}
               <button
                 onClick={handleShare}
-                className="text-xs text-gray-500 hover:text-[#FF69B4] flex items-center gap-1.5 self-start pt-1 transition-colors"
+                className="text-xs text-gray-500 hover:text-[#1F2266] flex items-center gap-1.5 self-start pt-1 transition-colors"
               >
                 {copied ? <Check size={14} className="text-emerald-500" /> : <Share2 size={14} />}
                 {copied ? "Link copied!" : "Share this painting"}
               </button>
 
               {/* Trust Badges */}
-              <div className="bg-white rounded-2xl p-4 border border-pink-100 flex flex-col gap-2.5 mt-2">
+              <div className="bg-white rounded-2xl p-4 border border-sky-100 flex flex-col gap-2.5 mt-2">
                 {product.category === "Daily Planner" ? (
                   <>
                     <div className="flex items-center gap-3 text-xs text-gray-700">
@@ -490,7 +490,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                       </span>
                     </div>
                     <div className="flex items-center gap-3 text-xs text-gray-700">
-                      <RotateCcw size={16} className="text-[#E05D78] shrink-0" />
+                      <RotateCcw size={16} className="text-[#23286B] shrink-0" />
                       <span>
                         <strong>Return Policy</strong>: No returns.
                       </span>
@@ -499,7 +499,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                 ) : (
                   <>
                     <div className="flex items-center gap-3 text-xs text-gray-700">
-                      <Truck size={16} className="text-[#D6657E] shrink-0" />
+                      <Truck size={16} className="text-[#2A2F7A] shrink-0" />
                       <span>
                         <strong>Free Shipping</strong> on orders above ₹500.
                       </span>
@@ -511,7 +511,7 @@ export default function ProductDetailPage({ params }: PageProps) {
                       </span>
                     </div>
                     <div className="flex items-center gap-3 text-xs text-gray-700">
-                      <RotateCcw size={16} className="text-[#E05D78] shrink-0" />
+                      <RotateCcw size={16} className="text-[#23286B] shrink-0" />
                       <span>
                         <strong>Return Policy</strong>: No returns.
                       </span>
@@ -523,7 +523,7 @@ export default function ProductDetailPage({ params }: PageProps) {
           </div>
 
           {/* Artwork Specs & Details Card */}
-          <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-pink-100 mb-16">
+          <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-sky-100 mb-16">
             <h2
               style={{ fontFamily: "var(--font-display)" }}
               className="text-xl sm:text-2xl font-bold text-gray-900 mb-6"
@@ -564,7 +564,7 @@ export default function ProductDetailPage({ params }: PageProps) {
               <div className="text-center mb-8">
                 <h2
                   style={{ fontFamily: "var(--font-body)" }}
-                  className="text-2xl font-bold text-[#FF69B4]"
+                  className="text-2xl font-bold text-[#1F2266]"
                 >
                   ✨ You May Also Admire ✨
                 </h2>

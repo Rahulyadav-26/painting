@@ -29,7 +29,7 @@ export default function HeroSection() {
         />
 
         {/* Ambient Warm Golden Rim Glow */}
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-[#E0659B]/15 blur-[120px] pointer-events-none" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-[#23286B]/15 blur-[120px] pointer-events-none" />
 
         {/* Hero Content Container */}
         <div className="container relative z-10 py-16 sm:py-24">
@@ -43,7 +43,7 @@ export default function HeroSection() {
             >
               {/* Prestige Curated Badge */}
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-[11px] font-semibold tracking-widest uppercase mb-6 shadow-sm">
-                <Sparkles size={13} className="text-[#FFA0B4]" />
+                <Sparkles size={13} className="text-[#A8D0DE]" />
                 <span>Original Indian Fine Art & Hand-Painted Canvases</span>
               </div>
 
@@ -53,7 +53,7 @@ export default function HeroSection() {
                 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.08] tracking-tight mb-6"
               >
                 Where Rare Artistry <br />
-                <span className="italic font-normal text-[#FFD6E5]">
+                <span className="italic font-normal text-[#DCE9EF]">
                   Meets Whimsical Living
                 </span>
               </h1>
@@ -71,7 +71,7 @@ export default function HeroSection() {
                   href="/shop"
                   className="btn-pill px-8 py-3.5 text-xs font-bold uppercase tracking-wider rounded-full shadow-lg transition-all hover:scale-105 inline-flex items-center gap-2.5"
                   style={{
-                    background: "linear-gradient(135deg, #FFA0B4 0%, #FF7096 100%)",
+                    background: "linear-gradient(135deg, #A8D0DE 0%, #1F2266 100%)",
                     color: "#FFFFFF",
                   }}
                 >
@@ -133,7 +133,7 @@ export default function HeroSection() {
             >
               <div className="w-full max-w-sm rounded-3xl bg-white/15 backdrop-blur-xl border border-white/30 p-5 shadow-2xl text-white">
                 <div className="flex items-center justify-between mb-3.5">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#FFD6E5] bg-white/10 px-2.5 py-1 rounded-full">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#DCE9EF] bg-white/10 px-2.5 py-1 rounded-full">
                     Featured Masterpiece
                   </span>
                   <span className="text-[10px] font-semibold text-white/70">
@@ -161,7 +161,7 @@ export default function HeroSection() {
                   >
                     Blushing Peonies
                   </h3>
-                  <p className="text-xs text-[#FFD6E5] font-medium mb-3">
+                  <p className="text-xs text-[#DCE9EF] font-medium mb-3">
                     by Priya Nair • Kochi, Kerala
                   </p>
                   <div className="flex items-center justify-between pt-3 border-t border-white/15">
@@ -171,7 +171,7 @@ export default function HeroSection() {
                     </div>
                     <Link
                       href="/product/blushing-peonies"
-                      className="px-4 py-2 rounded-full bg-white text-[#2B2329] hover:bg-[#FFD6E5] text-xs font-bold transition-all shadow-sm flex items-center gap-1.5"
+                      className="px-4 py-2 rounded-full bg-white text-[#2B2329] hover:bg-[#DCE9EF] text-xs font-bold transition-all shadow-sm flex items-center gap-1.5"
                     >
                       <Eye size={12} />
                       View Piece
@@ -189,7 +189,7 @@ export default function HeroSection() {
         <div className="container">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center sm:text-left">
             <div className="flex items-center justify-center sm:justify-start gap-3">
-              <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-[#FFA0B4]">
+              <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-[#A8D0DE]">
                 <Palette size={15} />
               </div>
               <div>

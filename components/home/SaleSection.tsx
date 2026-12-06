@@ -14,7 +14,7 @@ export default function SaleSection() {
   if (saleProducts.length === 0) return null;
 
   return (
-    <section className="py-20 bg-[#FFE3DC]/40">
+    <section className="py-20 bg-[#EAF3F7]/40">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -72,7 +72,7 @@ export default function SaleSection() {
                   </h3>
                   <p className="text-xs text-[#7A6F6F] mb-3">by {product.artist}</p>
                   <div className="flex items-center gap-2">
-                    <span className="text-base font-bold text-[#D6657E]">
+                    <span className="text-base font-bold text-[#2A2F7A]">
                       {formatPrice(product.salePrice!)}
                     </span>
                     <span className="text-sm text-[#7A6F6F] line-through">

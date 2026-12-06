@@ -30,7 +30,7 @@ export default function AllProductsSection({ onQuickView }: AllProductsSectionPr
   });
 
   return (
-    <section id="all-paintings" className="py-20 sm:py-28 bg-[#FDE2EE]/30 border-t border-[#FFD6E5]">
+    <section id="all-paintings" className="py-20 sm:py-28 bg-[#EDF4F7]/30 border-t border-[#DCE9EF]">
       <div className="container">
         {/* Section Header */}
         <motion.div
@@ -40,7 +40,7 @@ export default function AllProductsSection({ onQuickView }: AllProductsSectionPr
           transition={{ duration: 0.4 }}
           className="text-center mb-10"
         >
-          <span className="text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
+          <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full mb-3 inline-block shadow-xs">
             Complete Archive
           </span>
           <h2
@@ -68,7 +68,7 @@ export default function AllProductsSection({ onQuickView }: AllProductsSectionPr
               className={`px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap transition-all shadow-xs ${
                 activeCategory === cat
                   ? "bg-[#2B2329] text-white"
-                  : "bg-white text-gray-700 border border-[#FFD6E5] hover:border-[#FF7096] hover:bg-[#FDE2EE]/50"
+                  : "bg-white text-gray-700 border border-[#DCE9EF] hover:border-[#1F2266] hover:bg-[#EDF4F7]/50"
               }`}
             >
               {cat}

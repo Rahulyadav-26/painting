@@ -38,7 +38,7 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-20 bg-[#FFF8F5]">
+    <section className="py-20 bg-[#F8FAFB]">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -53,7 +53,7 @@ export default function TestimonialsSection() {
           >
             Loved by Art Lovers
           </h2>
-          <div className="h-[3px] w-16 rounded-full bg-gradient-to-r from-[#F4B6C2] to-[#D6657E] mx-auto mb-4" />
+          <div className="h-[3px] w-16 rounded-full bg-gradient-to-r from-[#A8D0DE] to-[#2A2F7A] mx-auto mb-4" />
           <p className="text-[#7A6F6F] text-lg max-w-md mx-auto">
             Real stories from collectors across India.
           </p>
@@ -84,13 +84,13 @@ export default function TestimonialsSection() {
               </p>
 
               {/* Product tag */}
-              <span className="text-[10px] font-semibold text-[#D6657E] bg-[#FFE3DC] rounded-full px-3 py-1 w-fit">
+              <span className="text-[10px] font-semibold text-[#2A2F7A] bg-[#EAF3F7] rounded-full px-3 py-1 w-fit">
                 {t.product}
               </span>
 
               {/* Author */}
-              <div className="flex items-center gap-3 pt-1 border-t border-[#FFE3DC]">
-                <div className="w-9 h-9 rounded-full overflow-hidden ring-2 ring-[#FFE3DC] shrink-0">
+              <div className="flex items-center gap-3 pt-1 border-t border-[#EAF3F7]">
+                <div className="w-9 h-9 rounded-full overflow-hidden ring-2 ring-[#EAF3F7] shrink-0">
                   <Image
                     src={t.avatar}
                     alt={t.name}

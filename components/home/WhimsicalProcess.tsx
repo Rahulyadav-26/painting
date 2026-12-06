@@ -38,15 +38,15 @@ export default function WhimsicalProcess() {
   ];
 
   return (
-    <section className="py-20 sm:py-24 bg-[#FFF9F6] relative overflow-hidden">
+    <section className="py-20 sm:py-24 bg-[#F8FAFB] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FCE5EB] text-[#C23D5B] text-[11px] font-bold uppercase tracking-widest mb-3">
-            <Heart size={10} className="fill-[#C23D5B]" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDF4F7] text-[#171B4D] text-[11px] font-bold uppercase tracking-widest mb-3">
+            <Heart size={10} className="fill-[#171B4D]" />
             MY CREATIVE PROCESS ♡
           </div>
-          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#3D272B] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F2430] tracking-tight">
             From idea to magic ♡
           </h2>
         </div>
@@ -54,7 +54,7 @@ export default function WhimsicalProcess() {
         {/* 5-step visual roadmap */}
         <div className="relative">
           {/* Subtle connecting line for desktop */}
-          <div className="hidden lg:block absolute top-12 left-12 right-12 h-0.5 border-t-2 border-dashed border-[#F5CAD4] z-0" />
+          <div className="hidden lg:block absolute top-12 left-12 right-12 h-0.5 border-t-2 border-dashed border-[#C9DEE8] z-0" />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
             {steps.map((st, idx) => {
@@ -69,17 +69,17 @@ export default function WhimsicalProcess() {
                   className="flex flex-col items-center text-center group"
                 >
                   {/* Step circle node */}
-                  <div className="w-20 h-20 rounded-full bg-white border-2 border-[#F6B2C0] shadow-md flex items-center justify-center text-[#E05D78] mb-4 group-hover:scale-110 group-hover:border-[#E05D78] transition-all relative">
+                  <div className="w-20 h-20 rounded-full bg-white border-2 border-[#A8D0DE] shadow-md flex items-center justify-center text-[#23286B] mb-4 group-hover:scale-110 group-hover:border-[#23286B] transition-all relative">
                     <Icon size={24} />
-                    <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-[#F67B92] text-white text-[10px] font-bold flex items-center justify-center">
+                    <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-[#3B4096] text-white text-[10px] font-bold flex items-center justify-center">
                       {idx + 1}
                     </span>
                   </div>
 
-                  <h3 className="font-serif font-bold text-base text-[#3D272B] mb-1.5">
+                  <h3 className="font-serif font-bold text-base text-[#1F2430] mb-1.5">
                     {st.title}
                   </h3>
-                  <p className="text-xs text-[#7A5A62] leading-relaxed max-w-xs font-sans">
+                  <p className="text-xs text-[#6B7280] leading-relaxed max-w-xs font-sans">
                     {st.desc}
                   </p>
                 </motion.div>

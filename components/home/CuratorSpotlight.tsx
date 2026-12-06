@@ -7,7 +7,7 @@ import { Sparkles, CheckCircle2, ArrowRight } from "lucide-react";
 
 export default function CuratorSpotlight() {
   return (
-    <section className="py-20 sm:py-28 bg-[#FFF8FA] overflow-hidden border-t border-[#FFD6E5]">
+    <section className="py-20 sm:py-28 bg-[#EDF4F7] overflow-hidden border-t border-[#DCE9EF]">
       <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Column: Visual Art Craftsmanship Showcase */}
@@ -32,9 +32,9 @@ export default function CuratorSpotlight() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-xs font-bold text-[#2B2329]">Original Impasto & 24k Gold Leaf</p>
-                    <p className="text-[11px] text-[#A87B8A]">Hand-stretched 400gsm Belgian linen canvas</p>
+                    <p className="text-[11px] text-[#9CA3AF]">Hand-stretched 400gsm Belgian linen canvas</p>
                   </div>
-                  <span className="text-[11px] font-bold text-[#FF7096] bg-[#FDE2EE] px-3 py-1 rounded-full">
+                  <span className="text-[11px] font-bold text-[#1F2266] bg-[#EDF4F7] px-3 py-1 rounded-full">
                     Archival Quality
                   </span>
                 </div>
@@ -42,8 +42,8 @@ export default function CuratorSpotlight() {
             </div>
 
             {/* Decorative Floating Accent Badge */}
-            <div className="absolute -top-6 -right-6 hidden sm:flex items-center gap-2.5 bg-white rounded-2xl p-4 shadow-xl border border-pink-100">
-              <div className="w-10 h-10 rounded-xl bg-[#FDE2EE] flex items-center justify-center text-[#FF7096]">
+            <div className="absolute -top-6 -right-6 hidden sm:flex items-center gap-2.5 bg-white rounded-2xl p-4 shadow-xl border border-sky-100">
+              <div className="w-10 h-10 rounded-xl bg-[#EDF4F7] flex items-center justify-center text-[#1F2266]">
                 <Sparkles size={20} />
               </div>
               <div>
@@ -61,7 +61,7 @@ export default function CuratorSpotlight() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="lg:col-span-6 flex flex-col items-start"
           >
-            <span className="text-xs font-bold text-[#FF7096] uppercase tracking-widest bg-white border border-[#FFD6E5] px-4 py-1.5 rounded-full mb-4 shadow-xs">
+            <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-white border border-[#DCE9EF] px-4 py-1.5 rounded-full mb-4 shadow-xs">
               Curator&apos;s Atelier
             </span>
 

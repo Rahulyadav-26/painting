@@ -49,7 +49,7 @@ export default function SectionHeading({
       <div
         className={cn(
           "h-[3px] w-16 rounded-full",
-          "bg-gradient-to-r from-[#F4B6C2] to-[#D6657E]",
+          "bg-gradient-to-r from-[#A8D0DE] to-[#2A2F7A]",
           align === "center" && "mx-auto",
           align === "right" && "ml-auto"
         )}

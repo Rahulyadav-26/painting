@@ -29,8 +29,8 @@ export default function CartPage() {
   if (!mounted) {
     return (
       <MainLayout>
-        <div className="min-h-[70vh] flex items-center justify-center bg-[#FFF5F7]">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#FF69B4]" />
+        <div className="min-h-[70vh] flex items-center justify-center bg-[#EDF4F7]">
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#1F2266]" />
         </div>
       </MainLayout>
     );
@@ -69,7 +69,7 @@ export default function CartPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-10 min-h-[80vh]">
+      <div className="bg-[#EDF4F7] py-10 min-h-[80vh]">
         <div className="section-container">
           {/* Page Heading */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
@@ -101,8 +101,8 @@ export default function CartPage() {
 
           {items.length === 0 ? (
             /* Empty Cart View */
-            <div className="card text-center py-16 px-6 max-w-lg mx-auto bg-white border border-pink-100 shadow-sm rounded-3xl">
-              <div className="w-20 h-20 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+            <div className="card text-center py-16 px-6 max-w-lg mx-auto bg-white border border-sky-100 shadow-sm rounded-3xl">
+              <div className="w-20 h-20 bg-sky-50 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
                 🎨
               </div>
               <h2
@@ -131,12 +131,12 @@ export default function CartPage() {
                   return (
                     <div
                       key={itemKey}
-                      className="bg-white p-4 sm:p-5 rounded-2xl border border-pink-100 shadow-sm flex flex-col sm:flex-row items-start sm:items-center gap-4 transition-all hover:border-pink-200"
+                      className="bg-white p-4 sm:p-5 rounded-2xl border border-sky-100 shadow-sm flex flex-col sm:flex-row items-start sm:items-center gap-4 transition-all hover:border-sky-200"
                     >
                       {/* Product Thumbnail */}
                       <Link
                         href={`/product/${product.slug}`}
-                        className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden bg-pink-50 shrink-0 border border-pink-100"
+                        className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden bg-sky-50 shrink-0 border border-sky-100"
                       >
                         <Image
                           src={product.images[0]}
@@ -150,14 +150,14 @@ export default function CartPage() {
                       {/* Product Info */}
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-2">
-                          <span className="text-[10px] font-bold text-[#FF69B4] uppercase tracking-wider">
+                          <span className="text-[10px] font-bold text-[#1F2266] uppercase tracking-wider">
                             {product.category}
                           </span>
                           <span
                             className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full ${
                               deliveryOption === "physical"
                                 ? "bg-amber-50 text-amber-800 border border-amber-200"
-                                : "bg-pink-50 text-[#C23D5B] border border-pink-100"
+                                : "bg-sky-50 text-[#171B4D] border border-sky-100"
                             }`}
                           >
                             {deliveryOption === "physical"
@@ -166,7 +166,7 @@ export default function CartPage() {
                           </span>
                         </div>
                         <Link href={`/product/${product.slug}`}>
-                          <h3 className="font-semibold text-gray-900 text-sm sm:text-base hover:text-[#FF69B4] transition-colors truncate mt-0.5">
+                          <h3 className="font-semibold text-gray-900 text-sm sm:text-base hover:text-[#1F2266] transition-colors truncate mt-0.5">
                             {product.title}
                           </h3>
                         </Link>
@@ -180,10 +180,10 @@ export default function CartPage() {
                       </div>
 
                       {/* Quantity Controls */}
-                      <div className="flex items-center border border-pink-200 bg-[#FFF8F5] rounded-full px-3 py-1">
+                      <div className="flex items-center border border-sky-200 bg-[#F8FAFB] rounded-full px-3 py-1">
                         <button
                           onClick={() => updateQuantity(product.id, quantity - 1, deliveryOption)}
-                          className="text-gray-600 hover:text-[#FF69B4] px-1 font-bold text-sm cursor-pointer"
+                          className="text-gray-600 hover:text-[#1F2266] px-1 font-bold text-sm cursor-pointer"
                           aria-label="Decrease quantity"
                         >
                           -
@@ -191,7 +191,7 @@ export default function CartPage() {
                         <span className="px-3 font-semibold text-xs text-gray-800">{quantity}</span>
                         <button
                           onClick={() => updateQuantity(product.id, quantity + 1, deliveryOption)}
-                          className="text-gray-600 hover:text-[#FF69B4] px-1 font-bold text-sm cursor-pointer"
+                          className="text-gray-600 hover:text-[#1F2266] px-1 font-bold text-sm cursor-pointer"
                           aria-label="Increase quantity"
                         >
                           +
@@ -226,7 +226,7 @@ export default function CartPage() {
                 {/* Back to Shop Link */}
                 <Link
                   href="/shop"
-                  className="inline-flex items-center gap-2 text-xs font-semibold text-[#FF69B4] hover:underline pt-2"
+                  className="inline-flex items-center gap-2 text-xs font-semibold text-[#1F2266] hover:underline pt-2"
                 >
                   <ArrowLeft size={14} /> Continue Browsing Artworks
                 </Link>
@@ -235,9 +235,9 @@ export default function CartPage() {
               {/* Right Column: Order Summary (4 cols) */}
               <div className="lg:col-span-4 flex flex-col gap-5">
                 {/* Promo Code Input Card */}
-                <div className="bg-white p-5 rounded-3xl border border-pink-100 shadow-sm">
+                <div className="bg-white p-5 rounded-3xl border border-sky-100 shadow-sm">
                   <h3 className="text-xs font-bold text-gray-800 uppercase tracking-wider mb-3 flex items-center gap-1.5">
-                    <Tag size={14} className="text-[#FF69B4]" /> Promo Code
+                    <Tag size={14} className="text-[#1F2266]" /> Promo Code
                   </h3>
                   <form onSubmit={handleApplyCoupon} className="flex gap-2">
                     <input
@@ -245,7 +245,7 @@ export default function CartPage() {
                       value={couponCode}
                       onChange={(e) => setCouponCode(e.target.value)}
                       placeholder="e.g. WHIMSY10"
-                      className="flex-1 px-3.5 py-2 rounded-xl bg-[#FFF8F5] border border-pink-100 text-xs font-medium uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-[#FF69B4]"
+                      className="flex-1 px-3.5 py-2 rounded-xl bg-[#F8FAFB] border border-sky-100 text-xs font-medium uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-[#1F2266]"
                     />
                     <button
                       type="submit"
@@ -271,10 +271,10 @@ export default function CartPage() {
                 </div>
 
                 {/* Total Summary Breakdown */}
-                <div className="bg-white p-6 rounded-3xl border border-pink-100 shadow-sm flex flex-col gap-4">
+                <div className="bg-white p-6 rounded-3xl border border-sky-100 shadow-sm flex flex-col gap-4">
                   <h3
                     style={{ fontFamily: "var(--font-display)" }}
-                    className="text-lg font-bold text-gray-900 border-b border-pink-100 pb-3"
+                    className="text-lg font-bold text-gray-900 border-b border-sky-100 pb-3"
                   >
                     Order Summary
                   </h3>
@@ -293,12 +293,12 @@ export default function CartPage() {
                     )}
                   </div>
 
-                  <div className="border-t border-pink-100 pt-3 flex justify-between items-baseline">
+                  <div className="border-t border-sky-100 pt-3 flex justify-between items-baseline">
                     <div>
                       <span className="font-bold text-sm text-gray-900 block">Total</span>
                       <span className="text-[10px] text-gray-400">All Indian taxes included</span>
                     </div>
-                    <span className="text-2xl font-black text-[#D6657E]">
+                    <span className="text-2xl font-black text-[#2A2F7A]">
                       {formatPrice(grandTotal)}
                     </span>
                   </div>
@@ -328,7 +328,7 @@ export default function CartPage() {
                   </button>
 
                   {!isAuthenticated && (
-                    <p className="text-[11px] text-center text-[#FF7096] font-medium">
+                    <p className="text-[11px] text-center text-[#1F2266] font-medium">
                       Authentication required to assign official Certificate of Authenticity
                     </p>
                   )}

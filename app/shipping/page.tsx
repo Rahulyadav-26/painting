@@ -11,10 +11,10 @@ export const metadata = {
 export default function ShippingPage() {
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 sm:py-16">
+      <div className="bg-[#EDF4F7] py-12 sm:py-16">
         <div className="section-container max-w-4xl">
           <div className="text-center mb-16">
-            <span className="text-xs font-bold text-[#FF69B4] uppercase tracking-widest bg-pink-100 px-3 py-1 rounded-full">
+            <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-sky-100 px-3 py-1 rounded-full">
               Delivery & Protection
             </span>
             <h1
@@ -30,8 +30,8 @@ export default function ShippingPage() {
           </div>
 
           <div className="space-y-8 mb-12">
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
-              <div className="w-12 h-12 rounded-2xl bg-pink-50 text-[#FF69B4] flex items-center justify-center shrink-0">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
+              <div className="w-12 h-12 rounded-2xl bg-sky-50 text-[#1F2266] flex items-center justify-center shrink-0">
                 <Truck size={24} />
               </div>
               <div className="flex-1">
@@ -57,7 +57,7 @@ export default function ShippingPage() {
               </div>
             </div>
 
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
               <div className="w-12 h-12 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0">
                 <Box size={24} />
               </div>
@@ -74,7 +74,7 @@ export default function ShippingPage() {
               </div>
             </div>
 
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-pink-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-sky-100 shadow-sm flex flex-col sm:flex-row gap-6 items-start">
               <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-500 flex items-center justify-center shrink-0">
                 <RotateCcw size={24} />
               </div>

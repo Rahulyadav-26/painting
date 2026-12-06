@@ -24,8 +24,8 @@ export default function WishlistPage() {
   if (!mounted) {
     return (
       <MainLayout>
-        <div className="min-h-[70vh] flex items-center justify-center bg-[#FFF5F7]">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#FF69B4]" />
+        <div className="min-h-[70vh] flex items-center justify-center bg-[#EDF4F7]">
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#1F2266]" />
         </div>
       </MainLayout>
     );
@@ -35,7 +35,7 @@ export default function WishlistPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-10 min-h-[80vh]">
+      <div className="bg-[#EDF4F7] py-10 min-h-[80vh]">
         <div className="section-container">
           <div className="text-center mb-10">
             <h1
@@ -51,7 +51,7 @@ export default function WishlistPage() {
           </div>
 
           {wishedProducts.length === 0 ? (
-            <div className="card text-center py-16 px-6 max-w-md mx-auto bg-white border border-pink-100 shadow-sm rounded-3xl">
+            <div className="card text-center py-16 px-6 max-w-md mx-auto bg-white border border-sky-100 shadow-sm rounded-3xl">
               <div className="text-5xl mb-4">🤍</div>
               <h2
                 style={{ fontFamily: "var(--font-display)" }}
@@ -73,9 +73,9 @@ export default function WishlistPage() {
                 return (
                   <div
                     key={product.id}
-                    className="card bg-white rounded-2xl overflow-hidden border border-pink-100 shadow-sm flex flex-col transition-all hover:shadow-md"
+                    className="card bg-white rounded-2xl overflow-hidden border border-sky-100 shadow-sm flex flex-col transition-all hover:shadow-md"
                   >
-                    <div className="relative aspect-square overflow-hidden bg-pink-50">
+                    <div className="relative aspect-square overflow-hidden bg-sky-50">
                       <Image
                         src={product.images[0]}
                         alt={product.title}
@@ -96,11 +96,11 @@ export default function WishlistPage() {
                     </div>
 
                     <div className="p-4 flex flex-col gap-2 flex-1">
-                      <span className="text-[10px] font-bold text-[#FF69B4] uppercase tracking-wider">
+                      <span className="text-[10px] font-bold text-[#1F2266] uppercase tracking-wider">
                         {product.category}
                       </span>
                       <Link href={`/product/${product.slug}`}>
-                        <h3 className="font-semibold text-gray-900 text-sm hover:text-[#FF69B4] transition-colors truncate">
+                        <h3 className="font-semibold text-gray-900 text-sm hover:text-[#1F2266] transition-colors truncate">
                           {product.title}
                         </h3>
                       </Link>

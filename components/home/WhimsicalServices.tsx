@@ -39,15 +39,15 @@ export default function WhimsicalServices() {
   ];
 
   return (
-    <section id="services" className="py-20 sm:py-24 bg-gradient-to-b from-[#FFF9F6] via-[#FFF3F5] to-[#FFF9F6] relative">
+    <section id="services" className="py-20 sm:py-24 bg-gradient-to-b from-[#F8FAFB] via-[#EDF4F7] to-[#F8FAFB] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FCE5EB] text-[#C23D5B] text-[11px] font-bold uppercase tracking-widest mb-3">
-            <Heart size={10} className="fill-[#C23D5B]" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDF4F7] text-[#171B4D] text-[11px] font-bold uppercase tracking-widest mb-3">
+            <Heart size={10} className="fill-[#171B4D]" />
             WHAT I DO ♡
           </div>
-          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#3D272B] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1F2430] tracking-tight">
             Services ♡
           </h2>
         </div>
@@ -63,17 +63,17 @@ export default function WhimsicalServices() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: idx * 0.08 }}
-                className="flex flex-col items-center text-center p-6 rounded-3xl bg-white border border-[#F8DCE2] shadow-xs hover:shadow-xl hover:border-[#F67B92] hover:-translate-y-1.5 transition-all duration-300 group"
+                className="flex flex-col items-center text-center p-6 rounded-3xl bg-white border border-[#DCE9EF] shadow-xs hover:shadow-xl hover:border-[#3B4096] hover:-translate-y-1.5 transition-all duration-300 group"
               >
                 {/* Spot Icon Avatar */}
-                <div className="w-16 h-16 rounded-2xl bg-[#FFF0F4] border border-[#FAD6DF] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-xs">
+                <div className="w-16 h-16 rounded-2xl bg-[#EDF4F7] border border-[#DCE9EF] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-xs">
                   <span>{s.emoji}</span>
                 </div>
 
-                <h3 className="font-serif font-bold text-base text-[#3D272B] mb-2">
+                <h3 className="font-serif font-bold text-base text-[#1F2430] mb-2">
                   {s.title}
                 </h3>
-                <p className="text-xs text-[#7A5A62] leading-relaxed font-sans">
+                <p className="text-xs text-[#6B7280] leading-relaxed font-sans">
                   {s.desc}
                 </p>
               </motion.div>
@@ -85,7 +85,7 @@ export default function WhimsicalServices() {
         <div className="text-center mt-12">
           <Link
             href="/commissions"
-            className="inline-flex items-center gap-2 py-3 px-6 rounded-full bg-white border border-[#F6C2CE] text-[#C23D5B] hover:bg-[#FCE5EB] font-bold text-xs uppercase tracking-wider shadow-xs hover:shadow-md transition-all"
+            className="inline-flex items-center gap-2 py-3 px-6 rounded-full bg-white border border-[#C9DEE8] text-[#171B4D] hover:bg-[#EDF4F7] font-bold text-xs uppercase tracking-wider shadow-xs hover:shadow-md transition-all"
           >
             <span>Have a project in mind? Let&apos;s talk</span>
             <span>♡</span>

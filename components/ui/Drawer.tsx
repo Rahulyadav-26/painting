@@ -75,14 +75,14 @@ export default function Drawer({
             transition={{ type: "spring", damping: 30, stiffness: 350 }}
             className={cn(
               "fixed top-0 bottom-0 w-full max-w-md",
-              "bg-[#FFF8F5] shadow-2xl z-50",
+              "bg-[#F8FAFB] shadow-2xl z-50",
               "flex flex-col",
               side === "right" ? "right-0 rounded-l-2xl" : "left-0 rounded-r-2xl",
               className
             )}
           >
             {/* Header */}
-            <div className="flex items-center justify-between px-6 py-5 border-b border-[#FFE3DC] shrink-0">
+            <div className="flex items-center justify-between px-6 py-5 border-b border-[#EAF3F7] shrink-0">
               {title && (
                 <h2
                   id="drawer-title"
@@ -95,7 +95,7 @@ export default function Drawer({
               <button
                 onClick={onClose}
                 aria-label="Close drawer"
-                className="ml-auto p-2 rounded-full hover:bg-[#FFE3DC] text-[#7A6F6F] hover:text-[#D6657E] transition-colors"
+                className="ml-auto p-2 rounded-full hover:bg-[#EAF3F7] text-[#7A6F6F] hover:text-[#2A2F7A] transition-colors"
               >
                 <X size={20} />
               </button>

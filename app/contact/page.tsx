@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <MainLayout>
-      <section className="w-full bg-[#FDE2EE] min-h-[70vh] py-16 sm:py-24 px-6 sm:px-8 flex items-center justify-center">
+      <section className="w-full bg-[#EDF4F7] min-h-[70vh] py-16 sm:py-24 px-6 sm:px-8 flex items-center justify-center">
         <div
           style={{ maxWidth: "660px" }}
           className="w-full mx-auto text-left"

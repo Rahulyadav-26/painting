@@ -45,10 +45,10 @@ export default function FAQPage() {
 
   return (
     <MainLayout>
-      <div className="bg-[#FFF5F7] py-12 sm:py-16">
+      <div className="bg-[#EDF4F7] py-12 sm:py-16">
         <div className="section-container max-w-3xl">
           <div className="text-center mb-12">
-            <span className="text-xs font-bold text-[#FF69B4] uppercase tracking-widest bg-pink-100 px-3 py-1 rounded-full">
+            <span className="text-xs font-bold text-[#1F2266] uppercase tracking-widest bg-sky-100 px-3 py-1 rounded-full">
               Got Questions?
             </span>
             <h1
@@ -67,22 +67,22 @@ export default function FAQPage() {
             {faqs.map((faq, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl border border-pink-100 shadow-sm overflow-hidden transition-all"
+                className="bg-white rounded-2xl border border-sky-100 shadow-sm overflow-hidden transition-all"
               >
                 <button
                   onClick={() => toggle(idx)}
-                  className="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-gray-900 text-sm hover:text-[#FF69B4] transition-colors"
+                  className="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-gray-900 text-sm hover:text-[#1F2266] transition-colors"
                 >
                   <span>{faq.q}</span>
                   <ChevronDown
                     size={16}
-                    className={`text-[#FF69B4] shrink-0 transition-transform duration-300 ${
+                    className={`text-[#1F2266] shrink-0 transition-transform duration-300 ${
                       openIndex === idx ? "rotate-180" : ""
                     }`}
                   />
                 </button>
                 {openIndex === idx && (
-                  <div className="px-6 pb-5 pt-1 text-xs text-gray-600 leading-relaxed border-t border-pink-50">
+                  <div className="px-6 pb-5 pt-1 text-xs text-gray-600 leading-relaxed border-t border-sky-50">
                     {faq.a}
                   </div>
                 )}
@@ -90,7 +90,7 @@ export default function FAQPage() {
             ))}
           </div>
 
-          <div className="bg-white p-6 rounded-3xl border border-pink-100 text-center text-xs">
+          <div className="bg-white p-6 rounded-3xl border border-sky-100 text-center text-xs">
             <p className="text-gray-600 mb-3">
               Still have questions? Our curator team is here to assist you.
             </p>

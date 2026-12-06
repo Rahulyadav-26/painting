@@ -44,19 +44,19 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
       <div className="fixed inset-0" onClick={onClose} />
 
       {/* Modal Card */}
-      <div className="relative bg-white rounded-3xl p-6 sm:p-8 max-w-2xl w-full border border-pink-100 shadow-2xl z-10 overflow-hidden">
+      <div className="relative bg-white rounded-3xl p-6 sm:p-8 max-w-2xl w-full border border-sky-100 shadow-2xl z-10 overflow-hidden">
         {/* Close Button */}
         <button
           onClick={onClose}
           aria-label="Close modal"
-          className="absolute top-4 right-4 w-9 h-9 rounded-full bg-pink-50 hover:bg-pink-100 text-gray-500 hover:text-[#FF7096] flex items-center justify-center transition-colors"
+          className="absolute top-4 right-4 w-9 h-9 rounded-full bg-sky-50 hover:bg-sky-100 text-gray-500 hover:text-[#1F2266] flex items-center justify-center transition-colors"
         >
           <X size={18} />
         </button>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
           {/* Image */}
-          <div className="relative aspect-square rounded-2xl overflow-hidden bg-[#FDE2EE] border border-pink-100">
+          <div className="relative aspect-square rounded-2xl overflow-hidden bg-[#EDF4F7] border border-sky-100">
             <Image
               src={product.images[0]}
               alt={product.title}
@@ -65,7 +65,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
               sizes="320px"
             />
             {product.isComingSoon ? (
-              <span className="absolute top-3 left-3 bg-gradient-to-r from-[#FF7096] to-[#E05D78] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase shadow-md flex items-center gap-1">
+              <span className="absolute top-3 left-3 bg-gradient-to-r from-[#1F2266] to-[#23286B] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase shadow-md flex items-center gap-1">
                 <Sparkles size={11} className="text-yellow-200" />
                 Coming Soon
               </span>
@@ -78,7 +78,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
 
           {/* Details */}
           <div className="flex flex-col gap-2.5 text-xs text-gray-600">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#FF7096] bg-pink-50 px-2.5 py-0.5 rounded-full self-start">
+            <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#1F2266] bg-sky-50 px-2.5 py-0.5 rounded-full self-start">
               {product.category}
             </span>
 
@@ -96,7 +96,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
             <div className="flex items-baseline gap-2 py-1">
               {product.salePrice ? (
                 <>
-                  <span className="text-xl font-black text-[#FF7096]">
+                  <span className="text-xl font-black text-[#1F2266]">
                     {formatPrice(product.salePrice, product.currency)}
                   </span>
                   <span className="text-xs text-gray-400 line-through">
@@ -119,7 +119,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                 <span
                   className={`w-2 h-2 rounded-full ${
                     product.isComingSoon
-                      ? "bg-[#FF7096] animate-pulse"
+                      ? "bg-[#1F2266] animate-pulse"
                       : product.inStock
                       ? "bg-[#10B981]"
                       : "bg-gray-400"
@@ -128,7 +128,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                 <span
                   className={`text-[11px] font-semibold ${
                     product.isComingSoon
-                      ? "text-[#FF7096]"
+                      ? "text-[#1F2266]"
                       : product.inStock
                       ? "text-[#10B981]"
                       : "text-gray-400"
@@ -141,7 +141,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                     : "Sold Out"}
                 </span>
               </div>
-              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-[#C23D5B] border border-rose-100">
+              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-[#171B4D] border border-sky-100">
                 No returns
               </span>
             </div>
@@ -154,7 +154,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                   onClick={() => setDeliveryOption("digital")}
                   className={`p-2 rounded-xl border text-left transition-all cursor-pointer ${
                     deliveryOption === "digital"
-                      ? "border-[#FF7096] bg-[#FFF0F4] ring-1 ring-[#FF7096]"
+                      ? "border-[#1F2266] bg-[#EDF4F7] ring-1 ring-[#1F2266]"
                       : "border-gray-200 bg-gray-50/50 hover:bg-white"
                   }`}
                 >
@@ -171,7 +171,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                   onClick={() => setDeliveryOption("physical")}
                   className={`p-2 rounded-xl border text-left transition-all cursor-pointer ${
                     deliveryOption === "physical"
-                      ? "border-[#FF7096] bg-[#FFF0F4] ring-1 ring-[#FF7096]"
+                      ? "border-[#1F2266] bg-[#EDF4F7] ring-1 ring-[#1F2266]"
                       : "border-gray-200 bg-gray-50/50 hover:bg-white"
                   }`}
                 >
@@ -190,9 +190,9 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                 <Link
                   href={`/product/${product.slug}`}
                   onClick={onClose}
-                  className="w-full py-2.5 px-4 rounded-full bg-gradient-to-r from-[#FFF0F4] to-[#FFE4EC] hover:from-[#FFE4EC] hover:to-[#FFD6E5] text-[#C23D5B] border border-[#F8BBD0] text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-xs transition-colors"
+                  className="w-full py-2.5 px-4 rounded-full bg-gradient-to-r from-[#EDF4F7] to-[#EDF4F7] hover:from-[#EDF4F7] hover:to-[#DCE9EF] text-[#171B4D] border border-[#C9DEE8] text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 shadow-xs transition-colors"
                 >
-                  <Sparkles size={13} className="text-[#E05D78]" />
+                  <Sparkles size={13} className="text-[#23286B]" />
                   <span>Coming Soon • View Details</span>
                 </Link>
               ) : (
@@ -213,15 +213,15 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                     isWished ? "info" : "success"
                   );
                 }}
-                className="w-10 h-10 rounded-full border border-pink-200 flex items-center justify-center hover:bg-pink-50 transition-colors"
+                className="w-10 h-10 rounded-full border border-sky-200 flex items-center justify-center hover:bg-sky-50 transition-colors"
                 aria-label="Wishlist"
               >
                 <Heart
                   size={16}
                   className={
                     isWished
-                      ? "text-[#FF7096] fill-[#FF7096]"
-                      : "text-gray-400 hover:text-[#FF7096]"
+                      ? "text-[#1F2266] fill-[#1F2266]"
+                      : "text-gray-400 hover:text-[#1F2266]"
                   }
                 />
               </button>
@@ -230,7 +230,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
             <Link
               href={`/product/${product.slug}`}
               onClick={onClose}
-              className="text-center text-[11px] text-[#FF7096] font-semibold hover:underline pt-1"
+              className="text-center text-[11px] text-[#1F2266] font-semibold hover:underline pt-1"
             >
               View Full Artwork Specs & Provenance →
             </Link>

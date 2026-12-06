@@ -30,7 +30,7 @@ export default function ScrollToTop() {
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
           aria-label="Scroll to top"
-          className="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-gradient-to-r from-[#FFA0B4] to-[#FF7096] text-white flex items-center justify-center shadow-lg hover:shadow-xl transition-all"
+          className="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-gradient-to-r from-[#A8D0DE] to-[#1F2266] text-white flex items-center justify-center shadow-lg hover:shadow-xl transition-all"
         >
           <ChevronUp size={22} strokeWidth={2.5} />
         </motion.button>
