@@ -158,6 +158,13 @@ export default function Footer() {
           </p>
         </div>
       </div>
+
+      {/* Giant watermark brand name — clipped at the footer's bottom edge */}
+      <div aria-hidden="true" className="relative overflow-hidden select-none pointer-events-none">
+        <p className="text-center font-extrabold leading-[0.78] tracking-tight whitespace-nowrap text-[12.8vw] text-white/[0.07] translate-y-[17%]">
+          MintedWhimsy
+        </p>
+      </div>
     </footer>
   );
 }

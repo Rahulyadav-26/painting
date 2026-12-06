@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import Reveal from "@/components/ui/Reveal";
 
 const categories = [
   {
@@ -44,24 +45,28 @@ export default function CategoryCircles() {
   return (
     <section className="py-14 sm:py-16 bg-white">
       <div className="container">
-        <div className="section-heading mb-10">
-          <h2>Shop By Categories</h2>
-        </div>
+        <Reveal>
+          <div className="section-heading mb-10">
+            <h2>Shop By Categories</h2>
+          </div>
+        </Reveal>
         <div className="flex flex-wrap justify-center gap-6 sm:gap-10">
-          {categories.map((c) => (
-            <Link key={c.label} href={c.href} className="group flex flex-col items-center w-[104px] sm:w-[128px]">
-              <span
-                className="block w-[104px] h-[104px] sm:w-[128px] sm:h-[128px] rounded-full p-2 transition-transform duration-300 group-hover:scale-105"
-                style={{ backgroundColor: c.disc }}
-              >
-                <span className="relative block w-full h-full rounded-full overflow-hidden">
-                  <Image src={c.image} alt={c.label} fill className="object-cover" sizes="128px" loading="lazy" />
+          {categories.map((c, i) => (
+            <Reveal key={c.label} delay={i * 80}>
+              <Link href={c.href} className="group flex flex-col items-center w-[104px] sm:w-[128px]">
+                <span
+                  className="block w-[104px] h-[104px] sm:w-[128px] sm:h-[128px] rounded-full p-2 transition-all duration-500 group-hover:scale-110 group-hover:shadow-[0_16px_36px_rgba(31,34,102,0.20)]"
+                  style={{ backgroundColor: c.disc }}
+                >
+                  <span className="relative block w-full h-full rounded-full overflow-hidden">
+                    <Image src={c.image} alt={c.label} fill className="object-cover transition-transform duration-500 group-hover:scale-110" sizes="128px" loading="lazy" />
+                  </span>
                 </span>
-              </span>
-              <span className="mt-3 text-sm sm:text-[15px] text-gray-700 group-hover:text-[#1F2266] text-center transition-colors">
-                {c.label}
-              </span>
-            </Link>
+                <span className="mt-3 text-sm sm:text-[15px] text-gray-700 group-hover:text-[#1F2266] group-hover:font-semibold text-center transition-all">
+                  {c.label}
+                </span>
+              </Link>
+            </Reveal>
           ))}
         </div>
       </div>

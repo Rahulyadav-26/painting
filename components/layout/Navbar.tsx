@@ -49,6 +49,7 @@ const menuItems = [
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [progress, setProgress] = useState(0);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchVal, setSearchVal] = useState("");
   const [mounted, setMounted] = useState(false);
@@ -62,7 +63,11 @@ export default function Navbar() {
   useEffect(() => {
     setMounted(true);
     checkAuth();
-    const handler = () => setScrolled(window.scrollY > 8);
+    const handler = () => {
+      setScrolled(window.scrollY > 8);
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      setProgress(max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0);
+    };
     window.addEventListener("scroll", handler, { passive: true });
     return () => window.removeEventListener("scroll", handler);
   }, [checkAuth]);
@@ -76,6 +81,11 @@ export default function Navbar() {
 
   return (
     <>
+      {/* ── Scroll progress — thin gradient line at the very top ── */}
+      <div
+        className="fixed top-0 left-0 h-[3px] z-[70] bg-gradient-to-r from-[#1F2266] via-[#5B8DB8] to-[#A8D0DE] transition-[width] duration-150 ease-out"
+        style={{ width: `${progress}%` }}
+      />
       {/* ── Announcement bar — deep navy, single static line ── */}
       <div className="bg-[#1F2266] text-white text-center text-[12px] sm:text-[13px] py-2 px-4">
         Instant digital delivery on your email&nbsp;&nbsp;•&nbsp;&nbsp;Free shipping on physical orders above ₹500
@@ -131,7 +141,7 @@ export default function Navbar() {
               <Link
                 href={isAuthenticated ? "/account" : "/login"}
                 aria-label={isAuthenticated ? "Account" : "Log in"}
-                className="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] transition-colors"
+                className="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] hover:scale-110 transition-all duration-300"
               >
                 {mounted && isAuthenticated && user?.name ? (
                   <span className="w-7 h-7 rounded-full bg-[#1F2266] text-white flex items-center justify-center text-xs font-bold">
@@ -144,7 +154,7 @@ export default function Navbar() {
               <Link
                 href="/wishlist"
                 aria-label="Wishlist"
-                className="relative w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] transition-colors"
+                className="relative w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] hover:scale-110 transition-all duration-300"
               >
                 <Heart size={21} strokeWidth={1.7} />
                 {mounted && wishlistCount > 0 && (
@@ -156,7 +166,7 @@ export default function Navbar() {
               <Link
                 href="/cart"
                 aria-label="Cart"
-                className="relative w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] transition-colors"
+                className="relative w-10 h-10 flex items-center justify-center text-gray-700 hover:text-[#1F2266] hover:scale-110 transition-all duration-300"
               >
                 <ShoppingBag size={21} strokeWidth={1.7} />
                 {mounted && totalItems > 0 && (
@@ -188,10 +198,10 @@ export default function Navbar() {
           <div className="container flex items-center justify-center gap-8 h-11">
             {/* Shop with mega dropdown */}
             <div className="relative group h-11 flex items-center">
-              <Link href="/shop" className="flex items-center gap-1 text-[15px] text-gray-800 hover:text-[#1F2266] font-medium">
-                Shop <ChevronDown size={14} className="text-gray-400" />
+              <Link href="/shop" className="link-underline flex items-center gap-1 text-[15px] text-gray-800 hover:text-[#1F2266] font-medium">
+                Shop <ChevronDown size={14} className="text-gray-400 transition-transform duration-300 group-hover:rotate-180" />
               </Link>
-              <div className="absolute left-1/2 -translate-x-1/2 top-11 w-[560px] bg-[#EDF4F7] border border-[#DCE9EF] rounded-b-lg shadow-lg p-6 grid grid-cols-3 gap-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div className="absolute left-1/2 -translate-x-1/2 top-11 w-[560px] bg-[#EDF4F7] border border-[#DCE9EF] rounded-b-lg shadow-[0_24px_50px_rgba(31,34,102,0.16)] p-6 grid grid-cols-3 gap-6 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-50">
                 {megaMenu.map((col) => (
                   <div key={col.heading}>
                     <p className="text-[13px] font-bold text-[#1F2430] mb-2.5">{col.heading}</p>
@@ -209,11 +219,11 @@ export default function Navbar() {
               </div>
             </div>
             {menuItems.map((item) => (
-              <Link key={item.href + item.label} href={item.href} className="text-[15px] text-gray-800 hover:text-[#1F2266] font-medium">
+              <Link key={item.href + item.label} href={item.href} className="link-underline text-[15px] text-gray-800 hover:text-[#1F2266] font-medium transition-colors">
                 {item.label}
               </Link>
             ))}
-            <Link href="/shop?sale=true" className="text-[15px] text-[#1F2266] font-semibold">
+            <Link href="/shop?sale=true" className="link-underline text-[15px] text-[#1F2266] font-semibold">
               Offers
             </Link>
           </div>
@@ -221,7 +231,7 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {mobileOpen && (
-          <nav className="lg:hidden border-b border-gray-100 bg-white">
+          <nav className="lg:hidden border-b border-gray-100 bg-white animate-menu-in">
             <div className="container py-3 flex flex-col">
               <Link href="/shop" onClick={() => setMobileOpen(false)} className="py-2.5 text-[15px] font-semibold text-gray-800 border-b border-gray-50">
                 Shop — All Products

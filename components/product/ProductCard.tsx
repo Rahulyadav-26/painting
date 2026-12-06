@@ -44,15 +44,17 @@ export default function ProductCard({ product, index = 0, onQuickView }: Product
 
   return (
     <motion.article
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.3, delay: index * 0.04 }}
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-30px" }}
+      whileHover={{ y: -6 }}
+      transition={{ duration: 0.45, delay: (index % 4) * 0.07, ease: "easeOut" }}
       className="h-full"
     >
-      <div className="group flex flex-col h-full bg-white rounded-2xl p-3 sm:p-4 border border-gray-200 hover:shadow-[0_10px_30px_rgba(31,34,102,0.12)] transition-shadow duration-300">
+      <div className="group flex flex-col h-full bg-white rounded-2xl p-3 sm:p-4 border border-gray-200 hover:border-[#A8D0DE] hover:shadow-[0_18px_40px_rgba(31,34,102,0.16)] transition-all duration-500">
         <Link href={`/product/${product.slug}`} className="block">
           {/* Square image */}
-          <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-[#F6F8F9]">
+          <div className="shine relative aspect-square w-full overflow-hidden rounded-lg bg-[#F6F8F9]">
             <Image
               src={product.images[0]}
               alt={product.title}
