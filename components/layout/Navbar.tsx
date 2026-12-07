@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ShoppingBag, Heart, Search, Menu, X, ChevronDown, User } from "lucide-react";
 import { useCartStore } from "@/store/cartStore";
 import { useWishlistStore } from "@/store/wishlistStore";
@@ -109,12 +110,17 @@ export default function Navbar() {
             </button>
 
             {/* Logo */}
-            <Link href="/" className="shrink-0 leading-none">
-              <span className="block text-[22px] sm:text-[26px] font-extrabold tracking-tight text-[#1F2266] uppercase">
-                Minted Whimsy
+            <Link href="/" className="shrink-0 leading-none flex items-center gap-2.5">
+              <span className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden ring-2 ring-[#A8D0DE] shadow-sm shrink-0">
+                <Image src="/images/profile-pic.jpg" alt="Minted Whimsy" fill className="object-cover" sizes="48px" priority />
               </span>
-              <span className="block text-[8.5px] uppercase tracking-[0.3em] text-gray-500 font-semibold mt-1">
-                Digital Art &amp; Stationery
+              <span>
+                <span className="block text-[22px] sm:text-[26px] font-extrabold tracking-tight text-[#1F2266] uppercase">
+                  Minted Whimsy
+                </span>
+                <span className="block text-[8.5px] uppercase tracking-[0.3em] text-gray-500 font-semibold mt-1">
+                  Digital Art &amp; Stationery
+                </span>
               </span>
             </Link>
 

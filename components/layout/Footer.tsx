@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Phone, Check } from "lucide-react";
 
 function InstagramIcon({ size = 16 }: { size?: number }) {
@@ -47,12 +48,17 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand + Newsletter */}
           <div>
-            <Link href="/" className="leading-none inline-block">
-              <span className="block text-[24px] font-extrabold tracking-tight uppercase text-white">
-                Minted Whimsy
+            <Link href="/" className="leading-none inline-flex items-center gap-3">
+              <span className="relative w-12 h-12 rounded-full overflow-hidden ring-2 ring-[#A8D0DE] shadow-sm shrink-0 bg-white">
+                <Image src="/images/profile-pic.jpg" alt="Minted Whimsy" fill className="object-cover" sizes="48px" />
               </span>
-              <span className="block text-[8.5px] uppercase tracking-[0.3em] text-[#A8D0DE] font-semibold mt-1">
-                Digital Art &amp; Stationery
+              <span>
+                <span className="block text-[24px] font-extrabold tracking-tight uppercase text-white">
+                  Minted Whimsy
+                </span>
+                <span className="block text-[8.5px] uppercase tracking-[0.3em] text-[#A8D0DE] font-semibold mt-1">
+                  Digital Art &amp; Stationery
+                </span>
               </span>
             </Link>
             <h4 className="mt-7 text-[13px] font-bold uppercase tracking-wider text-[#A8D0DE]">

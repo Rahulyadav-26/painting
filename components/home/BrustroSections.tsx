@@ -198,8 +198,10 @@ export function InstagramStrip() {
     <section className="py-12 sm:py-16 bg-[#A8D0DE]">
       <div className="container">
         <div className="flex items-center justify-center gap-4">
-          <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white flex items-center justify-center shadow-sm">
-            <span className="text-[#1F2266] font-extrabold text-xl sm:text-2xl tracking-tight">MW</span>
+          <span className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-[3px] shadow-md shrink-0">
+            <span className="relative block w-full h-full rounded-full overflow-hidden">
+              <Image src="/images/profile-pic.jpg" alt="Minted Whimsy profile picture" fill className="object-cover" sizes="80px" />
+            </span>
           </span>
           <div>
             <div className="flex items-center gap-3">
@@ -222,8 +224,21 @@ export function InstagramStrip() {
         </Reveal>
 
         <div className="grid grid-cols-4 grid-rows-2 gap-2 sm:gap-3 max-w-5xl mx-auto mt-8">
-          <a href={ig} target="_blank" rel="noreferrer" className="relative col-span-2 row-span-2 rounded-xl overflow-hidden group block aspect-square sm:aspect-auto">
-            <Image src="/images/studio-craft.jpg" alt="Inside the Minted Whimsy studio" fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 1024px) 50vw, 40vw" loading="lazy" />
+          <a href={ig} target="_blank" rel="noreferrer" className="relative col-span-2 row-span-2 rounded-xl overflow-hidden group block aspect-square sm:aspect-auto" aria-label="Watch our Krishna painting video on Instagram">
+            <Image src="/images/products/powerful-krishna-black-painting-print.jpg" alt="Krishna painting in progress" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 40vw" loading="lazy" />
+            <video
+              className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              src="/videos/krishna-painting-process.mp4"
+              poster="/images/products/powerful-krishna-black-painting-print.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+            />
+            <span className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-black/45 text-white flex items-center justify-center backdrop-blur-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.02 1.02 0 0 0 0-1.76L9.56 4.26A1.02 1.02 0 0 0 8 5.14Z" /></svg>
+            </span>
           </a>
           {instaTiles.map((t) => (
             <a key={t.image} href={ig} target="_blank" rel="noreferrer" className="relative rounded-xl overflow-hidden group block aspect-square">
